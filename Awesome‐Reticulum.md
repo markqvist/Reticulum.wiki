@@ -5,3 +5,13 @@
 - [reticulum-elixir](https://github.com/Sgiath/reticulum) - An Elixir implementation.
 - [reticulum-rs](https://github.com/ellenhp/reticulum-rs) - An abandoned Rust implementation targeting `no_std` usecases.
 - [retiuclum-network-stack](https://github.com/sergst83/reticulum-network-stack) - A Java based implementation.
+- [reticulum-packet-rs](https://github.com/Erethon/reticulum-packet-rs) - Library to parse Reticulum packets in Rust.
+
+## Tools and software around LXMF and Reticulum
+- [LXMF-Tools](https://github.com/SebastianObi/LXMF-Tools) - A collection of programs and tools to work with LXMF.
+- [LXMF_messageboard](https://github.com/chengtripp/lxmf_messageboard) - Message board implementation hosted by NomadNet.
+- [NomadLand](https://github.com/faragher/NomadLand) - A standalone message board implementation.
+- [lxmf-bot](https://github.com/randogoth/lxmf-bot) - A chatbot Python class for LXMF.
+- [lxmf-message](https://github.com/jooray/lxmf-message) - A Python script to send LXMF messages from the command line.
+- [RNS-Tools](https://github.com/SebastianObi/RNS-Tools) - Various tools that use Reticulum as a network stack.
+- [POPR](https://github.com/faragher/POPR) - Reticulum LXM distribution based on Post Office Protocol
