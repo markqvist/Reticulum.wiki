@@ -5,6 +5,7 @@
 - [reticulum-elixir](https://github.com/Sgiath/reticulum) - An Elixir implementation.
 - [reticulum-rs](https://github.com/ellenhp/reticulum-rs) - An abandoned Rust implementation targeting `no_std` usecases.
 - [retiuclum-network-stack](https://github.com/sergst83/reticulum-network-stack) - A Java based implementation.
+- [rust-reticulum](https://jirijakes.com/code/rust-reticulum/doc/trunk/README.md)- An advanced Rust implementation. [GitHub Mirror](https://github.com/jirijakes/rust-reticulum/tree/master).
 - [reticulum-packet-rs](https://github.com/Erethon/reticulum-packet-rs) - Library to parse Reticulum packets in Rust.
 
 ## Tools and software around LXMF and Reticulum
