@@ -8,7 +8,7 @@
 - [rust-reticulum](https://jirijakes.com/code/rust-reticulum/doc/trunk/README.md)- An advanced Rust implementation. [GitHub Mirror](https://github.com/jirijakes/rust-reticulum/tree/master).
 - [reticulum-packet-rs](https://github.com/Erethon/reticulum-packet-rs) - Library to parse Reticulum packets in Rust.
 - [SidebandOS iPhone/iPad TestFlight Beta](https://testflight.apple.com/join/ftgW9n0Z) - Open Beta test link for Apple TestFlight
-- [Beta RNode_Firmware for iPhone/iPad](https://github.com/cobraPA/ReticulumiOS/tree/iOS_merge1?tab=readme-ov-file) - RNode firmware supporting BLE for iPhone/iPad SidebandOS
+- [Beta RNode_Firmware for iPhone/iPad](https://github.com/cobraPA/RNode_Firmware_iOS/tree/kb_ble_test1) - RNode firmware supporting BLE for iPhone/iPad SidebandOS
 
 ## Tools and software around LXMF and Reticulum
 - [LXMF-Tools](https://github.com/SebastianObi/LXMF-Tools) - A collection of programs and tools to work with LXMF.
