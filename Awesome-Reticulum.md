@@ -7,8 +7,6 @@
 - [retiuclum-network-stack](https://github.com/sergst83/reticulum-network-stack) - A Java based implementation.
 - [rust-reticulum](https://jirijakes.com/code/rust-reticulum/doc/trunk/README.md)- An advanced Rust implementation. [GitHub Mirror](https://github.com/jirijakes/rust-reticulum/tree/master).
 - [reticulum-packet-rs](https://github.com/Erethon/reticulum-packet-rs) - Library to parse Reticulum packets in Rust.
-- [SidebandOS iPhone/iPad TestFlight Beta](https://testflight.apple.com/join/ftgW9n0Z) - Open Beta test link for Apple TestFlight
-- [Beta RNode_Firmware for iPhone/iPad](https://github.com/cobraPA/RNode_Firmware_iOS/tree/kb_ble_test1) - RNode firmware supporting BLE for iPhone/iPad SidebandOS
 
 ## Tools and software around LXMF and Reticulum
 - [LXMF-Tools](https://github.com/SebastianObi/LXMF-Tools) - A collection of programs and tools to work with LXMF.
@@ -18,3 +16,9 @@
 - [lxmf-message](https://github.com/jooray/lxmf-message) - A Python script to send LXMF messages from the command line.
 - [RNS-Tools](https://github.com/SebastianObi/RNS-Tools) - Various tools that use Reticulum as a network stack.
 - [POPR](https://github.com/faragher/POPR) - Reticulum LXM distribution based on Post Office Protocol
+
+## Alternative installation methods and custom firmware
+- [SidebandOS iPhone/iPad TestFlight Beta](https://testflight.apple.com/join/ftgW9n0Z) - Open Beta test link for Apple TestFlight
+- [Beta RNode_Firmware for iPhone/iPad](https://github.com/cobraPA/RNode_Firmware_iOS/tree/kb_ble_test1) - RNode firmware supporting BLE for iPhone/iPad SidebandOS
+- [F-Droid community repo for latest Sideband](https://reticulum.betweentheborders.com/fdroid/repo/) - See [#474](https://github.com/markqvist/Reticulum/discussions/474) for more details
+- [F-Droid community repo for older Sideband versions](https://reticulum.betweentheborders.com/fdroid/archive/) - See [#474](https://github.com/markqvist/Reticulum/discussions/474) for more details
