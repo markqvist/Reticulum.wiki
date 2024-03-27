@@ -11,11 +11,13 @@ Stub
 ## (2) Telemetry
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
-FIELD_TELEMETRY|0x02||
+FIELD_TELEMETRY|0x02|Node telemetry, all enabled sensors|
+
 ## (3) Telemetry Stream
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
-FIELD_TELEMETRY_STREAM|0x03||
+FIELD_TELEMETRY_STREAM|0x03|Aggregated downstream telemetry for bulk transfer|
+
 ## (4) Appearance 
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
@@ -30,17 +32,17 @@ Python example: lxm.field[LXMF.FIELD_ICON_APPEARANCE]=["hiking",\xff\xff\x00,\x0
 ## (5) File Attachment
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
-FIELD_FILE_ATTACHMENTS|0x05||
+FIELD_FILE_ATTACHMENTS|0x05|Arbitrary file transfer field|
 
 ## (6) Image Attachment
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
-FIELD_IMAGE|0x06||
+FIELD_IMAGE|0x06|Image container|
 
 ## (7) Audio Attachment
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
-FIELD_AUDIO|0x07||
+FIELD_AUDIO|0x07|Audio container|
 
 ## (8) Thread
 |Constant|Index|Description|Content|
@@ -50,7 +52,12 @@ FIELD_THREAD|0x08||
 ## (9) Commands
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
-FIELD_COMMANDS|0x09||
+FIELD_COMMANDS|0x09|Direct commands|
+
+Custom commands are sent in this field. Built in commands include:
+Ping
+Echo
+Signal
 
 ## (A) Results
 |Constant|Index|Description|Content|
