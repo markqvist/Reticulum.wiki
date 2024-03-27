@@ -42,7 +42,14 @@ FIELD_IMAGE|0x06|Image container|
 ## (7) Audio Attachment
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
-FIELD_AUDIO|0x07|Audio container|
+FIELD_AUDIO|0x07|Audio container|See below
+
+Usage from RVoice CODEC2 system. Experimental:
+|Key|Content|
+|---|---|
+CODEC| Codec in use (ex: Codec2)
+MODE| Mode (ex: 1200)
+BYTES| Data as packed bytes
 
 ## (8) Thread
 |Constant|Index|Description|Content|
@@ -55,9 +62,9 @@ FIELD_THREAD|0x08||
 FIELD_COMMANDS|0x09|Direct commands|
 
 Custom commands are sent in this field. Built in commands include:
-Ping
-Echo
-Signal
+`Ping`
+`Echo`
+`Signal`
 
 ## (A) Results
 |Constant|Index|Description|Content|
@@ -69,4 +76,3 @@ FIELD_RESULTS |0x0A||
 |---|:---:|---|---|
 FIELD_GROUP| 0x0B||
 
-# Provisional
