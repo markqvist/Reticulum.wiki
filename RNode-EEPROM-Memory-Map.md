@@ -13,8 +13,8 @@
 |0x9c||SF|Spreading Factor|
 |0x9d||CR|Coding Rate|
 |0x9e||TX|TX Power|
-|0x9f|4|BW|Bandwidth|
-|0xA3|4|Freq|Frequency|
+|0x9f - 0xa2|4|BW|Bandwidth|
+|0xa3 - 0xa6|4|Freq|Frequency|
 |0xa7                   ||CO|   Configuration OK|
 |0xb0||BT|Bluetooth Enable|
 |0xb1||DS|Display Set (Hardware Present)|
