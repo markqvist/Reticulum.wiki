@@ -19,3 +19,4 @@ Field|Type|Use
 ---|---|---
 0|Bool|Enable/disable peer (?)
 1|Int|Timestamp
+2|Int|Max transfer size, kB
