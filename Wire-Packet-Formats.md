@@ -4,13 +4,13 @@ Headers as typical.
 
 Data:
 
-Field|Size
----|---
-Key|64
-Name Hash|10
-Random Hash|10
-Signature|64
-Application Data|Varies
+Field|Size|Content
+---|---|---
+Key|64| Identity's public key
+Name Hash|10 | Full hash of expanded name
+Random Hash|10| Random Hash [5 bytes] + time[5 bytes]
+Signature|64| Ed25519 signature of signed data
+Application Data|Varies| String or msgpack data
 
 Application Data for Peers and Nodes is a string with the friendly name.
 
@@ -20,3 +20,7 @@ Field|Type|Use
 0|Bool|Enable/disable peer (?)
 1|Int|Timestamp
 2|Int|Max transfer size, kB
+
+
+
+Signed data consists of the destination hash, public key, name hash, random hash, and (if applicable) app_data.
