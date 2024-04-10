@@ -15,6 +15,9 @@ Application Data|Varies| String or msgpack data
 Application Data for Peers and Nodes is a string with the friendly name.
 
 Application Data for Propagation Nodes is a msgpacked list.
+
+Maximum specified Application data length is 465 bytes. With a type 1 header, absolute maximum is 481 bytes before violating MDU. 
+
 Field|Type|Use
 ---|---|---
 0|Bool|Enable/disable peer (?)
