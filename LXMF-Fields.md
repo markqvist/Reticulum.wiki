@@ -3,25 +3,22 @@ This page is under heavy construction. -- Even official fields are considered ex
 
 # Official
 ## (1) Embedded LXMs
+*Not yet fully implemented, and spec is likely to change*
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
 FIELD_EMBEDDED_LXMS|0x01||
 
-*Not yet fully implemented, and spec is likely to change*
-
 ## (2) Telemetry
+*See the Sideband application source code for telemetry format info*
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
 FIELD_TELEMETRY|0x02|Node telemetry, all enabled sensors|
 
-*See the Sideband application source code for telemetry format info*
-
 ## (3) Telemetry Stream
+*See the Sideband application source code for telemetry format info*
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
 FIELD_TELEMETRY_STREAM|0x03|Aggregated downstream telemetry for bulk transfer|
-
-*See the Sideband application source code for telemetry format info*
 
 ## (4) Appearance 
 |Constant|Index|Description|Content|
@@ -65,28 +62,31 @@ image = ["webp", image_data]
 lxm_fields = { LXMF.FIELD_IMAGE: image }
 lxm = LXMF.LXMessage(dest, source, message_content, desired_method=LXMF.LXMessage.DIRECT, fields=lxm_fields)
 ```
-image = ["webp", buf.getvalue()]
 
 ## (7) Audio Attachment
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
-FIELD_AUDIO|0x07|Audio container|See below
+FIELD_AUDIO|0x07|Audio container for non-realtime purposes|See below
 
-Usage from RVoice CODEC2 system. Experimental:
-|Key|Content|
-|---|---|
-CODEC| Codec in use (ex: Codec2)
-MODE| Mode (ex: 1200)
-BYTES| Data as packed bytes
+See https://github.com/markqvist/LXMF/blob/master/LXMF/LXMF.py for available audio modes.
+
+```python
+# Audio fields are a list with two entries of:
+#   - The audio mode in use, from one of the available modes
+#   - The audio data encoded according to the specified mode
+audio = [LXMF.AM_CODEC2_2400, audio_data]
+lxm_fields = { LXMF.FIELD_AUDIO: audio }
+lxm = LXMF.LXMessage(dest, source, message_content, desired_method=LXMF.LXMessage.DIRECT, fields=lxm_fields)
+```
 
 ## (8) Thread
+*Not yet fully implemented, and spec is likely to change*
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
 FIELD_THREAD|0x08||
 
-*Not yet fully implemented, and spec is likely to change*
-
 ## (9) Commands
+*See the Sideband application source code for command/result format info*
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
 FIELD_COMMANDS|0x09|Direct commands|
@@ -97,14 +97,13 @@ Custom commands are sent in this field. Built in commands include:
 `Signal`
 
 ## (A) Results
+*See the Sideband application source code for command/result format info*
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
 FIELD_RESULTS |0x0A||
 
 ## (B) Group
+*Not yet fully implemented, and spec is likely to change*
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
 FIELD_GROUP| 0x0B||
-
-*Not yet fully implemented, and spec is likely to change*
-
