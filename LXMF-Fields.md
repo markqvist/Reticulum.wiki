@@ -1,7 +1,5 @@
-This page is under heavy construction. -- Even official fields are considered experimental
+*This page is under heavy construction - Most fields are considered experimental!*
 
-
-# Official
 ## (1) Embedded LXMs
 *Not yet fully implemented, and spec is likely to change*
 |Constant|Index|Description|Content|
@@ -39,7 +37,7 @@ lxm = LXMF.LXMessage(dest, source, message_content, desired_method=LXMF.LXMessag
 ## (5) File Attachment
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
-FIELD_FILE_ATTACHMENTS|0x05|List of file attachments|
+FIELD_FILE_ATTACHMENTS|0x05|List of file attachments|See example
 
 ##### Example code
 ```python
@@ -54,7 +52,7 @@ with open(file_name, "rb") as att_file:
 ## (6) Image Attachment
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
-FIELD_IMAGE|0x06|Image container|
+FIELD_IMAGE|0x06|Image container|See example
 
 ```python
 # Include an image
@@ -66,7 +64,7 @@ lxm = LXMF.LXMessage(dest, source, message_content, desired_method=LXMF.LXMessag
 ## (7) Audio Attachment
 |Constant|Index|Description|Content|
 |---|:---:|---|---|
-FIELD_AUDIO|0x07|Audio container for non-realtime purposes|See below
+FIELD_AUDIO|0x07|Audio container for non-realtime purposes|See example
 
 See https://github.com/markqvist/LXMF/blob/master/LXMF/LXMF.py for available audio modes.
 
