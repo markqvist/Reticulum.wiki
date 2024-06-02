@@ -1,5 +1,7 @@
 *This page is under heavy construction - Most fields are considered experimental!*
 
+Common for all fields is that LXMF handles binary packing before sending. All fields must be passed in the specified format, often as a `list` with specific fields. Internally, LXMF uses [MessagePack](https://msgpack.org/) to pack data, so it can be efficiently transferred over the air/wire by [Reticulum](https://reticulum.network).
+
 ## (1) Embedded LXMs
 *Not yet fully implemented, and spec is likely to change*
 |Constant|Index|Description|Content|
