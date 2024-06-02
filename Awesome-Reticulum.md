@@ -16,7 +16,7 @@
 - [lxmf-message](https://github.com/jooray/lxmf-message) - A Python script to send LXMF messages from the command line.
 - [RNS-Tools](https://github.com/SebastianObi/RNS-Tools) - Various tools that use Reticulum as a network stack.
 - [POPR](https://github.com/faragher/POPR) - Reticulum LXM distribution based on Post Office Protocol
-- [Reticulum WebChat](https://github.com/liamcottle/reticulum-webchat) - Web-based LXMF client for Reticulum
+- [Reticulum MeshChat](https://github.com/liamcottle/reticulum-meshchat) - Web-based LXMF client for Reticulum
 
 ## Alternative installation methods and custom firmware
 - [SidebandOS iPhone/iPad TestFlight Beta](https://testflight.apple.com/join/ftgW9n0Z) - Open Beta test link for Apple TestFlight
