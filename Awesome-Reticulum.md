@@ -19,6 +19,7 @@
 - [Reticulum MeshChat](https://github.com/liamcottle/reticulum-meshchat) - Web-based LXMF client for Reticulum
 
 ## Alternative installation methods and custom firmware
+- Experimental [microReticulum Firmware](https://github.com/attermann/microReticulum_Firmware) for RNode devices with embedded Reticulum Transport Instance
 - [SidebandOS iPhone/iPad TestFlight Beta](https://testflight.apple.com/join/ftgW9n0Z) - Open Beta test link for Apple TestFlight
 - [Beta RNode_Firmware for iPhone/iPad](https://github.com/cobraPA/RNode_Firmware_iOS/tree/kb_ble_test1) - RNode firmware supporting BLE for iPhone/iPad SidebandOS
 - [F-Droid community repo for latest Sideband](https://reticulum.betweentheborders.com/fdroid/repo/) - See [#474](https://github.com/markqvist/Reticulum/discussions/474) for more details
