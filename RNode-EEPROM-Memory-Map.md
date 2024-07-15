@@ -20,3 +20,5 @@
 |0xb1||DS|Display Set (Hardware Present)|
 |0xb2||DI|Display Intensity|
 |0xb3||DA|Display Address|
+
+The included checksum is not a firmware checksum, but an MD5 hash of the product, model, hardware revision, serial, and time of creation.(0x00 - 0x0a)
