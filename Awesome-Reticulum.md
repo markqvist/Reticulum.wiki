@@ -17,6 +17,8 @@
 - [RNS-Tools](https://github.com/SebastianObi/RNS-Tools) - Various tools that use Reticulum as a network stack.
 - [POPR](https://github.com/faragher/POPR) - Reticulum LXM distribution based on Post Office Protocol
 - [Reticulum MeshChat](https://github.com/liamcottle/reticulum-meshchat) - Web-based LXMF client for Reticulum
+- [LXMF Weather Bot](https://gitlab.com/ivans-reticulum-bots/Weather-LXMF-Bot) - A OpenWeatherMap bot.
+- [LXMF JS8Call Bot](https://gitlab.com/ivans-reticulum-bots/JS8Call-LXMF-Bot) - Receive messages from JS8Call.
 
 ## Alternative installation methods and custom firmware
 - Experimental [microReticulum Firmware](https://github.com/attermann/microReticulum_Firmware) for RNode devices with embedded Reticulum Transport Instance
