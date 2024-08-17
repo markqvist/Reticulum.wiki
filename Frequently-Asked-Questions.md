@@ -16,7 +16,7 @@ _**Distribution Net:**_ An E2EE message store to allow storage of messages for o
 
 _**LXMF:**_ Lightweight Extensible Message Format. A message format built for Reticulum that supports text or binary encoded information. Typically uses "fields," which are msgpack'd byte arrays that allow images, audio, files, telemetry, etc. to be attached to message and handed by the end user while maintaining full backwards compatibility (a new field or message type will remain unhandled, but feed bad data into the app)
 
-_**LXMRouter: **_The system that actually routes LXMF messages, and is run behind the scenes for Sideband, NomadNet, and MeshChat.
+_**LXMRouter:**_ The system that actually routes LXMF messages, and is run behind the scenes for Sideband, NomadNet, and MeshChat.
 
 # How is Reticulum different from _Insert System Here_?
 
