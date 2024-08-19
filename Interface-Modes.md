@@ -33,7 +33,7 @@ Notes | Designed to be used on mobile interfaces. Low expiration time reduces th
 
 Mode:|Boundary
 ---|---
-Path Expiration | 24 Hours
+Path Expiration | 7 Days
 Seek Path | No
 Notes | Designed as the edge of a logical network, particularly over different hardware. Some internal differences, but mostly for announce propagation. Announces from a boundary interface will not be broadcast over AP or Roaming interfaces.
 
