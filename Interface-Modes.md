@@ -14,7 +14,7 @@ Mode:|Gateway
 ---|---
 Path Expiration | 7 Days
 Seek Path | Yes
-Notes | Alias "gw", Full interface with additional path-seeking logic. This allows networks to reduce announce load while still having full direct connectivity to destinations.
+Notes | Alias "gw". Full interface with additional path-seeking logic. This allows networks to reduce announce load while still having full direct connectivity to destinations.
 
 
 Mode:|Access Point
