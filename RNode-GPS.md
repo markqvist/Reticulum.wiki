@@ -6,6 +6,12 @@ Data is sent to to and received from the RNode over UART. (Default 115200 Baud, 
 
 RNode command codes are subject to change.
 
+# Usage
+
+This is designed to pass NMEA sentences from the radio to the computer attached over the RNode. It is not intended to be a high-precision stand-alone device and lacks things like satellite lists, DoP, or NTP capabilities. Onboard time and location information is designed for on-RNode display purposes or for super-low power capabilities, such as ATMega systems controlling the RNode.
+
+Additional on-board features are not expected. Support for additional modems is possible given a known control code standard.
+
 # General Format
 
 ## To RNode:
