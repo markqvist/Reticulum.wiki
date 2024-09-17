@@ -9,10 +9,11 @@ Field|Size|Content
 Key|64| Identity's public key
 Name Hash|10 | Full hash of expanded name
 Random Hash|10| Random Hash [5 bytes] + time[5 bytes]
+Ratchet|32| Ed25519 Ratchet Hash
 Signature|64| Ed25519 signature of signed data
-Application Data|Varies: 0 - 317| String or msgpack data
+Application Data|Varies: 0 - 285| String or msgpack data
 
-Application Data for Peers and Nodes is a string with the friendly name. Note: This information is outdated and does not include the latest anti-spam measures.
+Application Data for Peers and Nodes is a string with the friendly name. Note: This may no longer be correct, and the data is always in a msgpacked list.
 
 Application Data for Propagation Nodes is a msgpacked list.
 
