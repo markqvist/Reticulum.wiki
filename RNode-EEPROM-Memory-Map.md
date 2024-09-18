@@ -1,3 +1,5 @@
+# EEPROM Contents
+
 ![eeprom](https://github.com/markqvist/Reticulum/assets/47290019/d9656230-ace4-439f-9760-f912b27d7336)
 
 |Address|Bytes|Key|Description|
@@ -22,3 +24,15 @@
 |0xb3||DA|Display Address|
 
 The included checksum is not a firmware checksum, but an MD5 hash of the product, model, hardware revision, serial, and time of creation.(0x00 - 0x0a)
+
+# Writing
+
+The EEPROM is written not through a flashing utility, but through the RNode itself, making it rather agnostic as to what the hardware is. So long as the firmware is written correctly and the EEPROM contents are well-formed, it should work on all hardware.
+
+|FEND|CMD_ROM_WRITE|ADDRESS|DATA|FEND|
+|---|---|---|---|---|
+|0x0c| 0x52 |<SINGLE_BYTE>|<SINGLE_BYTE>|0x0c|
+
+The data must be escaped and can be read back via `FEND CMD_ROM_READ(0x51) 0x00 FEND`. 
+
+RNodeconf writes the product, model, hardware revision, serial, creation time, checksum, and signature. Additional fields can be used for persistent settings (such as the backlight) or special purposes (the TNC mode settings).
