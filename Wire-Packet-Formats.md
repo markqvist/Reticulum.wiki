@@ -22,8 +22,8 @@ Maximum specified Application Data length on wire is 465 bytes. With a type 1 he
 Field|Type|Use
 ---|---|---
 0|Bool|Enable/disable peer (?)
-1|Int|Timestamp
-2|Int|Max transfer size, kB
+1|Int32|Timestamp
+2|Int16|Max transfer size, kB
 
 
 
