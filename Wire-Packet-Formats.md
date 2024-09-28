@@ -6,14 +6,21 @@ Data:
 
 Field|Size|Content
 ---|---|---
-Key|64| Identity's public key
+Public Key|32| Identity's public encryption key
+Signing Key|32| Identity's public signing key
 Name Hash|10 | Full hash of expanded name
 Random Hash|10| Random Hash [5 bytes] + time[5 bytes]
 Ratchet|32| Ed25519 Ratchet Hash
 Signature|64| Ed25519 signature of signed data
 Application Data|Varies: 0 - 285| String or msgpack data
 
-Application Data for Peers and Nodes is a string with the friendly name. Note: This may no longer be correct, and the data is always in a msgpacked list.
+Legacy Application Data for Peers and Nodes is a string with the friendly name. Modern Announces use a msgpacked array that contains the name as an array of bytes and the ticket cost, if any.
+
+Field|Type|Use
+---|---|---
+0|Array|Friendly name
+1|Byte|Ticket value
+
 
 Application Data for Propagation Nodes is a msgpacked list.
 
