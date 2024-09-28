@@ -24,7 +24,6 @@ Field|Type|Use
 
 Application Data for Propagation Nodes is a msgpacked list.
 
-Maximum specified Application Data length on wire is 465 bytes. With a type 1 header, absolute maximum is 481 bytes before violating MDU. An announce, using a type 2 header and with 148 bytes of fixed data, limits the Application Data in an announce to 317 bytes; it is good practice to keep this data as small as possible due to transmission to all stations, including LoRa and RF equipped nodes. Given the limited memory on MCUs, this may be application limited.
 
 Field|Type|Use
 ---|---|---
@@ -32,6 +31,6 @@ Field|Type|Use
 1|Int32|Timestamp
 2|Int16|Max transfer size, kB
 
+Maximum specified Application Data length on wire is 465 bytes. With a type 1 header, absolute maximum is 481 bytes before violating MDU. An announce, using a type 2 header and with 148 bytes of fixed data, limits the Application Data in an announce to 317 bytes; it is good practice to keep this data as small as possible due to transmission to all stations, including LoRa and RF equipped nodes. Given the limited memory on MCUs, this may be application limited.
 
-
-Signed data consists of the destination hash, public key, name hash, random hash, and (if applicable) app_data.
+Signed data consists of the destination hash, public keys, name hash, random hash, and (if applicable) app_data.
