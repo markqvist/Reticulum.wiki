@@ -76,6 +76,18 @@ If your jurisdiction has laws regarding "service providers" for E2EE messengers,
 
 Reticulum is as legal as any other system providing the same functionality, so laws regarding encryption over the Internet, radio, telephone, wire, broadcast, etc. all apply. This is a tremendously complicated field, and if there's any question, a specialist attorney would need to be told the specific application in question.
 
+# Why don't all nodes route data by default?
+
+You may have seen that the docs say, "Every node can become a transport node, simply by enabling it in it’s configuration, but there is no need for every node on the network to be a transport node. Letting every node be a transport node will in most cases degrade the performance and reliability of the network," and you might wonder why that is the case. Mark Qvist explains:
+
+> Routing traffic is not free, it requires some sort of knowledge, and obtaining that knowledge has a bandwidth cost associated with it, no matter how smart you get about it. At the bottom of it, information theory is really thermodynamics, and you don't get a free meal in terms of energy. Information is energy, so by obtaining it, there will always be expenditure. In any network, that expenditure is bandwidth (which is, again, energy).
+>
+> 1. Let all nodes route traffic, and you end up wasting huge amounts of bandwidth on path/routing/maintenance traffic for potentially hundreds of nodes that will never actually route any traffic. And in addition, routing efficiency will be much worse, most packets will likely need many more hops than optimal.
+> 2. You design some algorithm that tries to elect optimal routing topologies. You are now wasting all your bandwidth on that. There's a physical limit too, in terms of how many nodes your network can now support, which gets exponentially smaller when your medium speed drops. Goodbye to using LoRa and similar.
+> 3. You then say, to [heck] with it, and just decide [to flood route] everything, and hope for the best. Well, you see what happens here too.
+>
+> In the end, the approach Reticulum takes is the most optimal, and the only solution that is scalable and functional in the real world, even over very low-bandwidth mediums. ([source](https://github.com/markqvist/Reticulum/discussions/422))
+
 # What's to stop someone from flooding the network?
 
 As a routed network, a packet sent to a single destination would go through a single path and likely jam a single router. Sending packets to multiple other destinations would cause issues for local routers, but the larger network would be less affected as paths diverge. This is generally true of all routed networks, and proper interface settings and topography can assist in a single router's overload not affecting the wider network.
