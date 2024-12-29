@@ -19,6 +19,7 @@
 - [Reticulum MeshChat](https://github.com/liamcottle/reticulum-meshchat) - Web-based LXMF client for Reticulum
 - [LXMF Weather Bot](https://gitlab.com/ivans-reticulum-bots/Weather-LXMF-Bot) - A OpenWeatherMap bot.
 - [LXMF JS8Call Bot](https://gitlab.com/ivans-reticulum-bots/JS8Call-LXMF-Bot) - Receive messages from JS8Call.
+ - [nomadForum](https://codeberg.org/AutumnSpark1226/nomadForum) - Forum/BBS software for NomadNet pages.
 
 ## Alternative installation methods and custom firmware
 - Experimental [microReticulum Firmware](https://github.com/attermann/microReticulum_Firmware) for RNode devices with embedded Reticulum Transport Instance
