@@ -80,7 +80,7 @@ Reticulum is as legal as any other system providing the same functionality, so l
 
 As a routed network, a packet sent to a single destination would go through a single path and likely jam a single router. Sending packets to multiple other destinations would cause issues for local routers, but the larger network would be less affected as paths diverge. This is generally true of all routed networks, and proper interface settings and topography can assist in a single router's overload not affecting the wider network.
 
-There is a conceptual threat behind using announces, which are effectively propagated with flood routing, but there are systems in place to mitigate this.
+There is a conceptual threat behind using announces, which are propagated using rules closer to that of standard flood routing, but there are systems in place to mitigate this.
 
 First, announces have a bandwidth cap. No matter the number of announces pending, a router will use the bulk of its bandwidth for transmitting messages, not announces. Second, announce flood triggers special logic that prevents unknown destinations from broadcasting large numbers of announces, allowing known-good destinations to continue unimpeded operation and queuing any suspicious announces until they can be rebroadcast at a reasonable rate after the burst has concluded. Third, individual servers can limit announce rates of all destinations, preventing a destination from announcing far more frequently than is useful.
 
