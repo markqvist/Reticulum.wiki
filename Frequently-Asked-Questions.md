@@ -1,6 +1,6 @@
 # So what is ...
 
-_**Reticulum:**_ A protocol enabling scalable, efficient, and secure peer-to-peer networks with no central authority. Also generally refers to the entire project and associated systems.
+_**Reticulum:**_ A protocol enabling scalable, efficient, and secure networks with no central authority. Also generally refers to the entire project and associated systems.
 
 _**RNS:**_ Reticulum Network Stack; the reference implementation of Reticulum. 
 
