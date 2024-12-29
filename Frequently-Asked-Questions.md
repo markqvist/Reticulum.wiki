@@ -86,7 +86,9 @@ You may have seen that the docs say, "Every node can become a transport node, si
 > 2. You design some algorithm that tries to elect optimal routing topologies. You are now wasting all your bandwidth on that. There's a physical limit too, in terms of how many nodes your network can now support, which gets exponentially smaller when your medium speed drops. Goodbye to using LoRa and similar.
 > 3. You then say, to [heck] with it, and just decide [to flood route] everything, and hope for the best. Well, you see what happens here too.
 >
-> In the end, the approach Reticulum takes is the most optimal, and the only solution that is scalable and functional in the real world, even over very low-bandwidth mediums. ([source](https://github.com/markqvist/Reticulum/discussions/422))
+> In the end, the approach Reticulum takes is the most optimal, and the only solution that is scalable and functional in the real world, even over very low-bandwidth mediums.
+
+Source: https://github.com/markqvist/Reticulum/discussions/422#discussioncomment-8163253
 
 # What's to stop someone from flooding the network?
 
