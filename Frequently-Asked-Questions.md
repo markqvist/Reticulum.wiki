@@ -1,22 +1,22 @@
 # So what is ...
 
-_**Reticulum:**_ A cryptographically centered network stack. Also generally refers to the entire project and associated systems.
+_**Reticulum:**_ A protocol enabling scalable, efficient, and secure peer-to-peer networks with no central authority. Also generally refers to the entire project and associated systems.
 
-_**RNS:**_ The Reticulum Network Stack: the routed network stack underlying all of Reticulum. 
+_**RNS:**_ Reticulum Network Stack; the reference implementation of Reticulum. 
 
-_**Shared Instance:**_ The RNS only starts once per machine, and all other programs connect to it. However, if the first one goes down, they all lose their connection. This is why the RNS daemon (rnsd) is run as a service or prior to any other application.
+_**Shared Instance:**_ RNS only starts once per machine, and all other programs connect to it. However, if the first one goes down, they all lose their connection. This is why the RNS daemon (rnsd) is run as a service or prior to any other application.
 
 _**Sideband:**_ A cross platform, Kivy powered, GUI messenger app. It includes image, voice, and telemetry features, including distributed telemetry and situation mapping.
 
 _**Nomad Network:**_ A terminal-based messenger app that also includes distribution net, page, and page viewing capabilities. 
 
-_**MeshChat:**_ A cross platform messenger app that includes image, voice, and additional features, such as preliminary page viewing capabilities. Under rapid development. 
-
-_**Distribution Net:**_ An E2EE message store to allow storage of messages for offline destinations.
+_**MeshChat:**_ A cross platform messenger app that includes image, voice, and additional features, such as page viewing capabilities and a network visualizer. Under rapid development. 
 
 _**LXMF:**_ Lightweight Extensible Message Format. A message format built for Reticulum that supports text or binary encoded information. Typically uses "fields," which are msgpack'd byte arrays that allow images, audio, files, telemetry, etc. to be attached to message and handed by the end user while maintaining full backwards compatibility (a new field or message type will remain unhandled, but feed bad data into the app)
 
-_**LXMRouter:**_ The system that actually routes LXMF messages, and is run behind the scenes for Sideband, NomadNet, and MeshChat.
+_**Distribution Net:**_ An E2EE message store to allow storage of LXMF messages for offline destinations.
+
+_**LXMRouter:**_ The system that handles LXMF messages, and is run behind the scenes for Sideband, NomadNet, and MeshChat.
 
 # How does routing work without authoritative systems?
 
@@ -80,9 +80,9 @@ Reticulum is as legal as any other system providing the same functionality, so l
 
 As a routed network, a packet sent to a single destination would go through a single path and likely jam a single router. Sending packets to multiple other destinations would cause issues for local routers, but the larger network would be less affected as paths diverge. This is generally true of all routed networks, and proper interface settings and topography can assist in a single router's overload not affecting the wider network.
 
-There is a conceptual threat behind using announces, which are generally a TTL enabled flood route, but there are systems in place to mitigate this.
+There is a conceptual threat behind using announces, which are effectively propagated with flood routing, but there are systems in place to mitigate this.
 
-First, annouces have a bandwidth cap. No matter the number of announces pending, a router will use the bulk of its bandwidth for transmitting messages, not announces. Second, announce flood triggers special logic that prevents unknown destinations from broadcasting large numbers of announces, allowing known-good destinations to continue unimpeded operation and queuing any suspicious announces until they can be rebroadcast at a reasonable rate after the burst has concluded. Third, individual servers can limit announce rates of all destinations, preventing a destination from announcing far more frequently than is useful.
+First, announces have a bandwidth cap. No matter the number of announces pending, a router will use the bulk of its bandwidth for transmitting messages, not announces. Second, announce flood triggers special logic that prevents unknown destinations from broadcasting large numbers of announces, allowing known-good destinations to continue unimpeded operation and queuing any suspicious announces until they can be rebroadcast at a reasonable rate after the burst has concluded. Third, individual servers can limit announce rates of all destinations, preventing a destination from announcing far more frequently than is useful.
 
 # What's to stop someone from flooding the radio to prevent communication?
 
