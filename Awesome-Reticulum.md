@@ -7,6 +7,7 @@
 - [retiuclum-network-stack](https://github.com/sergst83/reticulum-network-stack) - A Java based implementation.
 - [rust-reticulum](https://jirijakes.com/code/rust-reticulum/doc/trunk/README.md)- An advanced Rust implementation. [GitHub Mirror](https://github.com/jirijakes/rust-reticulum/tree/master).
 - [reticulum-packet-rs](https://github.com/Erethon/reticulum-packet-rs) - Library to parse Reticulum packets in Rust.
+- [reticulum-go](https://github.com/Sudo-Ivan/Reticulum-Go) - Go implementation.
 
 ## Tools and software around LXMF and Reticulum
 - [LXMF-Tools](https://github.com/SebastianObi/LXMF-Tools) - A collection of programs and tools to work with LXMF.
@@ -17,9 +18,11 @@
 - [RNS-Tools](https://github.com/SebastianObi/RNS-Tools) - Various tools that use Reticulum as a network stack.
 - [POPR](https://github.com/faragher/POPR) - Reticulum LXM distribution based on Post Office Protocol
 - [Reticulum MeshChat](https://github.com/liamcottle/reticulum-meshchat) - Web-based LXMF client for Reticulum
-- [LXMF Weather Bot](https://gitlab.com/ivans-reticulum-bots/Weather-LXMF-Bot) - A OpenWeatherMap bot.
-- [LXMF JS8Call Bot](https://gitlab.com/ivans-reticulum-bots/JS8Call-LXMF-Bot) - Receive messages from JS8Call.
  - [nomadForum](https://codeberg.org/AutumnSpark1226/nomadForum) - Forum/BBS software for NomadNet pages.
+- [Ren Browser](https://github.com/Sudo-Ivan/Ren-Browser) - NomadNet Page Browser.
+- [LXMFy](https://lxmfy.quad4.io/) - LXMF Bot Framework.
+- [LXMFy JS8Call Bot](https://github.com/lxmfy/js8call-bot) - JS8Call bot built using LXMFy framework.
+- [LXMFy Ollama Bot](https://github.com/lxmfy/ollama-bot) - Ollama bot built using LXMFy framework.
 
 ## Alternative installation methods and custom firmware
 - Experimental [microReticulum Firmware](https://github.com/attermann/microReticulum_Firmware) for RNode devices with embedded Reticulum Transport Instance
