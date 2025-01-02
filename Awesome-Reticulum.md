@@ -17,12 +17,16 @@
 - [lxmf-message](https://github.com/jooray/lxmf-message) - A Python script to send LXMF messages from the command line.
 - [RNS-Tools](https://github.com/SebastianObi/RNS-Tools) - Various tools that use Reticulum as a network stack.
 - [POPR](https://github.com/faragher/POPR) - Reticulum LXM distribution based on Post Office Protocol
-- [Reticulum MeshChat](https://github.com/liamcottle/reticulum-meshchat) - Web-based LXMF client for Reticulum
- - [nomadForum](https://codeberg.org/AutumnSpark1226/nomadForum) - Forum/BBS software for NomadNet pages.
+- [nomadForum](https://codeberg.org/AutumnSpark1226/nomadForum) - Forum/BBS software for NomadNet pages.
 - [Ren Browser](https://github.com/Sudo-Ivan/Ren-Browser) - NomadNet Page Browser.
 - [LXMFy](https://lxmfy.quad4.io/) - LXMF Bot Framework.
 - [LXMFy JS8Call Bot](https://github.com/lxmfy/js8call-bot) - JS8Call bot built using LXMFy framework.
 - [LXMFy Ollama Bot](https://github.com/lxmfy/ollama-bot) - Ollama bot built using LXMFy framework.
+
+## Dedicated LXMF Clients
+- [NomadNet](https://github.com/markqvist/NomadNet) - Terminal-based client
+- [Reticulum MeshChat](https://github.com/liamcottle/reticulum-meshchat) - Desktop GUI client
+- [Sideband](https://github.com/markqvist/Sideband) - Cross-platform GUI client
 
 ## Alternative installation methods and custom firmware
 - Experimental [microReticulum Firmware](https://github.com/attermann/microReticulum_Firmware) for RNode devices with embedded Reticulum Transport Instance
