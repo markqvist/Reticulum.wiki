@@ -1,4 +1,4 @@
-# A list of Awesome Reticulum adjacent software
+**A list of Awesome Reticulum adjacent software**
 
 ## Non-reference and WIP Reticulum implementations 
 - [reticulum-mcu](https://github.com/attermann/reticulum-mcu) - A work in progress C++ implementation targetting MCUs.
