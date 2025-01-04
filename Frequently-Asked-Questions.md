@@ -1,4 +1,6 @@
-# So what is ...
+# Reticulum
+
+## So what is ...
 
 _**Reticulum:**_ A protocol enabling scalable, efficient, and secure networks with no central authority. Also generally refers to the entire project and associated systems.
 
@@ -18,7 +20,7 @@ _**Distribution Net:**_ An E2EE message store to allow storage of LXMF messages 
 
 _**LXMRouter:**_ The system that handles LXMF messages, and is run behind the scenes for Sideband, NomadNet, and MeshChat.
 
-# How does routing work without authoritative systems?
+## How does routing work without authoritative systems?
 
 Reticulum works by having local routing tables. When a destination announces its presence, it sends its address and public key on all known interfaces. Each interface that sees it processes it, and depending on its hop count and the interface mode, may pass it along.
 
@@ -28,7 +30,7 @@ The details of how announces are propagated and complicated and can break down t
 
 For those familiar with DNS, this is not unlike a local name server that knows the local hosts, but must query another server when an unknown server is requested. The major difference is in this case it doesn't need an upstream server, it can query the network as a whole.
 
-# How is Reticulum different from _Insert System Here_?
+## How is Reticulum different from _Insert System Here_?
 
 It's hard to say without knowing both systems rather well. Reticulum is a routed network stack that functions over multiple media, physical and virtual, including TCP, RF, Serial, and I2P. 
 
@@ -42,9 +44,9 @@ If you're asking about voice transmissions, then LXMF uses CODEC2 to transmit vo
 
 If you're a developer, it's a network stack. It transfers data. It is end to end encrypted and uses ephemeral AES encryption over links established using public/private key exchanges. It currently lacks multicast (for encryption reasons) but the "group" destination with distributed routing is currently under development.
 
-Reticulum prizes efficiency, decentralization, and security. Without examining other projects from the ground up, this is as good a primer as possible.
+Reticulum focuses on efficiency, decentralization, and security. Without examining other projects from the ground up, this is as good a primer as possible.
 
-# How secure is Reticulum?
+## How secure is Reticulum?
 
 Short version: Used properly, Reticulum meets or exceeds industry standards. It has forward secrecy and uses proven cryptographic primitives in proven methods. If any of these standards become insecure, Reticulum is designed for easy replacement of cryptographic standards.
 
@@ -58,11 +60,11 @@ From a risk management perspective, cracking the AES encryption on a single link
 
 By avoiding novel encryption, Reticulum uses proven industry standards to create a secure network stack that avoids the attack vectors inherent in other stacks.
 
-# What do you mean by forward secret?
+## What do you mean by forward secret?
 
 Forward secret means that if the encryption of a single exchange is broken, no other exchange is compromised. This means if not all traffic is sensitive, it's possible an attacker could spend days, months, or even years of machine time to decrypt a lunch order, and all other messages remain secure.
 
-# What's the legality of the system?
+## What's the legality of the system?
 
 This is not legal advice, as even if a contributor is a lawyer, they are not _your_ lawyer.
 
@@ -76,7 +78,7 @@ If your jurisdiction has laws regarding "service providers" for E2EE messengers,
 
 Reticulum is as legal as any other system providing the same functionality, so laws regarding encryption over the Internet, radio, telephone, wire, broadcast, etc. all apply. This is a tremendously complicated field, and if there's any question, a specialist attorney would need to be told the specific application in question.
 
-# Why don't all nodes route data by default?
+## Why don't all nodes route data by default?
 
 You may have seen that the docs say, "Every node can become a transport node, simply by enabling it in its configuration, but there is no need for every node on the network to be a transport node. Letting every node be a transport node will in most cases degrade the performance and reliability of the network," and you might wonder why that is the case. Mark Qvist explains:
 
@@ -88,9 +90,9 @@ You may have seen that the docs say, "Every node can become a transport node, si
 >
 > In the end, the approach Reticulum takes is the most optimal, and the only solution that is scalable and functional in the real world, even over very low-bandwidth mediums.
 
-Source: https://github.com/markqvist/Reticulum/discussions/422#discussioncomment-8163253
+Source: https://github.com/markqvist/Reticulum/discussions/422##discussioncomment-8163253
 
-# What's to stop someone from flooding the network?
+## What's to stop someone from flooding the network?
 
 As a routed network, a packet sent to a single destination would go through a single path and likely jam a single router. Sending packets to multiple other destinations would cause issues for local routers, but the larger network would be less affected as paths diverge. This is generally true of all routed networks, and proper interface settings and topography can assist in a single router's overload not affecting the wider network.
 
@@ -98,28 +100,30 @@ There is a conceptual threat behind using announces, which are propagated using 
 
 First, announces have a bandwidth cap. No matter the number of announces pending, a router will use the bulk of its bandwidth for transmitting messages, not announces. Second, announce flood triggers special logic that prevents unknown destinations from broadcasting large numbers of announces, allowing known-good destinations to continue unimpeded operation and queuing any suspicious announces until they can be rebroadcast at a reasonable rate after the burst has concluded. Third, individual servers can limit announce rates of all destinations, preventing a destination from announcing far more frequently than is useful.
 
-# What's to stop someone from flooding the radio to prevent communication?
+## What's to stop someone from flooding the radio to prevent communication?
 
 Nothing. This is a matter for local authorities, be it law enforcement or the private owner of the band. Electronic warfare is a major discipline and solutions to this issue are of international interest. That being said, radio direction-finding is a mature technology and RF power drops off quickly, so leading enforcement to a jammer is somewhat trivial; it's like finding what light bulb was left on.
 
-# What are the system requirements for running a Reticulum node?
+## What are the system requirements for running a Reticulum node?
 
 This varies significantly and is becoming far more consistent. Most Pi-like SBCs can run the network stack and a node without issue, although the Gen 1 and Zeroes tend to require manual compilation of the crypto libraries or a less secure pure-Python implementation. Through experimentation, a major node can run on a single core in the GHz class with about 780 MB of RAM. This includes file transfer and other capability, but this is application specific, as Reticulum can load a file and transfer it, requiring the file be loaded into RAM, or stream it directly with a much lower overhead. At time of writing, major nodes are running on a 2 gig VM, a Pi 4, and a 2 gig Le Potato. 
 
 A pure router written in C for microcontrollers is under development, but does not currently support all features of the network stack.
 
-# What RNode LoRa transceiver should I buy?
+# RNode
+
+## What RNode LoRa transceiver should I buy?
 
 There are a ton of Reticulum-compatible options right now.
 
 * The RAK RAK4631 is currently one of the better options out there, as it is orders of magnitude most efficient than ESP32-based boards due to its use of an nRF52840 microcontroller. They sell a 'Meshtastic Starter Kit' model that comes with an (apparently) decent antenna, but not a case. The RAK19003 base board is recommended unless you need a display. It currently costs $28 at the time of writing, about $10 more than competing offerings.
 * The Heltec LoRa32 v3 is the main alternative, as despite being roughly 10 times less efficient it is very cheap. If you look in the right places, it can come with a case and antenna, though neither are exceptional. It can be found for around $20 for the set.
 
-Whichever RNode you buy, make sure to get the right frequencies for your country, and check compatibility [here](https://github.com/markqvist/RNode_Firmware?tab=readme-ov-file#supported-boards--devices) if you decide on a different one.
+Whichever RNode you buy, make sure to get the right frequencies for your country, and check compatibility [here](https://github.com/markqvist/RNode_Firmware?tab=readme-ov-file##supported-boards--devices) if you decide on a different one.
 
 After you acquire your board, you will need to flash the RNode firmware. Liam Cottle's [RNode flasher](https://liamcottle.github.io/rnode-flasher/) is recommended for this.
 
-# What is the range of an RNode?
+## What is the range of an RNode?
 
 Line of sight.
 
@@ -127,13 +131,13 @@ The distance varies so wildly, that's the best answer available. Tests from a no
 
 The location of the antenna will make a substantial difference, as will the intervening terrain. Models are only available for determining the effects of changes on a known system, not to estimate range whole cloth.
 
-# What is the power consumption of an RNode?
+## What is the power consumption of an RNode?
 
 Depends on the hardware. ESP32 based devices idle at around 150 mA for planning numbers, and varies wildly with transmit power.
 
 nRF52 based systems have dramatically lower idle power consumption.
 
-# Why won't my TX Power go over 17 / Radio State Mismatch
+## Why won't my TX Power go over 17 / Radio State Mismatch
 
 Many of the boards RNode supports technically support up to 20 dBm, but are only rated to 17 for continuous operation. The Semtech datasheets are clear they can only be run at 20 dBm at a small duty cycle, but can be frustratingly vague on the specifics. As an announce may take up to 30 seconds at slower data rates (where you'd be more likely to use high power) and the IoT model for LoRa tends to expect very short transmission times, it's nearly certain an RNode at 20 dBm would damage itself nearly immediately. The firmware for the boards that only support 17 dBm continuous will cap the power, and if the software tries to push it further, the RNode will report the radio is at 17, and the software will see that as a Radio State Mismatch error.
 
