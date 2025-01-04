@@ -78,7 +78,7 @@ Reticulum is as legal as any other system providing the same functionality, so l
 
 # Why don't all nodes route data by default?
 
-You may have seen that the docs say, "Every node can become a transport node, simply by enabling it in it’s configuration, but there is no need for every node on the network to be a transport node. Letting every node be a transport node will in most cases degrade the performance and reliability of the network," and you might wonder why that is the case. Mark Qvist explains:
+You may have seen that the docs say, "Every node can become a transport node, simply by enabling it in its configuration, but there is no need for every node on the network to be a transport node. Letting every node be a transport node will in most cases degrade the performance and reliability of the network," and you might wonder why that is the case. Mark Qvist explains:
 
 > Routing traffic is not free, it requires some sort of knowledge, and obtaining that knowledge has a bandwidth cost associated with it, no matter how smart you get about it. At the bottom of it, information theory is really thermodynamics, and you don't get a free meal in terms of energy. Information is energy, so by obtaining it, there will always be expenditure. In any network, that expenditure is bandwidth (which is, again, energy).
 >
@@ -102,13 +102,24 @@ First, announces have a bandwidth cap. No matter the number of announces pending
 
 Nothing. This is a matter for local authorities, be it law enforcement or the private owner of the band. Electronic warfare is a major discipline and solutions to this issue are of international interest. That being said, radio direction-finding is a mature technology and RF power drops off quickly, so leading enforcement to a jammer is somewhat trivial; it's like finding what light bulb was left on.
 
-# What are the system requirements for a node?
+# What are the system requirements for running a Reticulum node?
 
 This varies significantly and is becoming far more consistent. Most Pi-like SBCs can run the network stack and a node without issue, although the Gen 1 and Zeroes tend to require manual compilation of the crypto libraries or a less secure pure-Python implementation. Through experimentation, a major node can run on a single core in the GHz class with about 780 MB of RAM. This includes file transfer and other capability, but this is application specific, as Reticulum can load a file and transfer it, requiring the file be loaded into RAM, or stream it directly with a much lower overhead. At time of writing, major nodes are running on a 2 gig VM, a Pi 4, and a 2 gig Le Potato. 
 
 A pure router written in C for microcontrollers is under development, but does not currently support all features of the network stack.
 
-# What is the range of an RNode
+# What RNode LoRa transceiver should I buy?
+
+There are a ton of Reticulum-compatible options right now.
+
+* The RAK RAK4631 is currently one of the better options out there, as it is orders of magnitude most efficient than ESP32-based boards due to its use of an nRF52840 microcontroller. They sell a 'Meshtastic Starter Kit' model that comes with an (apparently) decent antenna, but not a case. The RAK19003 base board is recommended unless you need a display. It currently costs $28 at the time of writing, about $10 more than competing offerings.
+* The Heltec LoRa32 v3 is the main alternative, as despite being roughly 10 times less efficient it is very cheap. If you look in the right places, it can come with a case and antenna, though neither are exceptional. It can be found for around $20 for the set.
+
+Whichever RNode you buy, make sure to get the right frequencies for your country, and check compatibility [here](https://github.com/markqvist/RNode_Firmware?tab=readme-ov-file#supported-boards--devices) if you decide on a different one.
+
+After you acquire your board, you will need to flash the RNode firmware. Liam Cottle's [RNode flasher](https://liamcottle.github.io/rnode-flasher/) is recommended for this.
+
+# What is the range of an RNode?
 
 Line of sight.
 
