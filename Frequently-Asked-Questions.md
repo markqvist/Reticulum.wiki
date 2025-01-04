@@ -116,7 +116,7 @@ A pure router written in C for microcontrollers is under development, but does n
 
 There are a ton of Reticulum-compatible options right now.
 
-* The RAK RAK4631 is currently one of the better options out there, as it is orders of magnitude most efficient than ESP32-based boards due to its use of an nRF52840 microcontroller. They sell a 'Meshtastic Starter Kit' model that comes with an (apparently) decent antenna, but not a case. The RAK19003 base board is recommended unless you need a display. It currently costs $28 at the time of writing, about $10 more than competing offerings.
+* The RAK4630/RAK4631 is currently one of the better options out there, as it is orders of magnitude most efficient than ESP32-based boards due to its use of an nRF52840 microcontroller. They sell a 'Meshtastic Starter Kit' model that comes with an (apparently) decent antenna, but not a case. The RAK19003 base board is recommended unless you need a display. It currently costs $28 at the time of writing, about $10 more than competing offerings.
 * The Heltec LoRa32 v3 is the main alternative, as despite being roughly 10 times less efficient it is very cheap. If you look in the right places, it can come with a case and antenna, though neither are exceptional. It can be found for around $20 for the set.
 
 Whichever RNode you buy, make sure to get the right frequencies for your country, and check compatibility [here](https://github.com/markqvist/RNode_Firmware?tab=readme-ov-file##supported-boards--devices) if you decide on a different one.
