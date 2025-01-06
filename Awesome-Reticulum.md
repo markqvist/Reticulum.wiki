@@ -8,6 +8,7 @@
 - [rust-reticulum](https://jirijakes.com/code/rust-reticulum/doc/trunk/README.md)- An advanced Rust implementation. [GitHub Mirror](https://github.com/jirijakes/rust-reticulum/tree/master).
 - [reticulum-packet-rs](https://github.com/Erethon/reticulum-packet-rs) - Library to parse Reticulum packets in Rust.
 - [reticulum-go](https://github.com/Sudo-Ivan/Reticulum-Go) - Go implementation.
+- [reticulum-zig](https://github.com/ion232/reticulum-zig) - Zig implementation for embedded devices and operating systems.
 
 ## Tools and software around LXMF and Reticulum
 - [LXMF-Tools](https://github.com/SebastianObi/LXMF-Tools) - A collection of programs and tools to work with LXMF.
