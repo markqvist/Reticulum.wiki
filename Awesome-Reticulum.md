@@ -29,6 +29,9 @@
 - [Reticulum MeshChat](https://github.com/liamcottle/reticulum-meshchat) - Desktop GUI client
 - [Sideband](https://github.com/markqvist/Sideband) - Cross-platform GUI client
 
+## Tools & Resourrrces for Creating NomadNet Pages
+- [Micron Playground](https://rfnexus.github.io/micron-parser-js/)
+
 ## Alternative installation methods and custom firmware
 - Experimental [microReticulum Firmware](https://github.com/attermann/microReticulum_Firmware) for RNode devices with embedded Reticulum Transport Instance
 - [SidebandOS iPhone/iPad TestFlight Beta](https://testflight.apple.com/join/ftgW9n0Z) - Open Beta test link for Apple TestFlight
