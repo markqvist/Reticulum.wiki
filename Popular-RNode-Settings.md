@@ -6,4 +6,7 @@
 * freq=433575000 | bw=125000 | sf=8 | cr=5 | Boras, ([source](https://matrix.to/#/#reticulum:matrix.org/$qrYrJEl0gpcTlDaDCCNEKhWp5pMAFRpSLecWxjZESdY))
 * freq=866000000 | bw=125000 | sf=8 | cr=8 | Mörbylånga/Bredinge 
 
+### United Kingdom
+* freq=867500000 | bw=125000 | sf=9 | cr=5 | Various Locations ([source](https://www.youtube.com/watch?v=aBt56UpaQ0E))
+
 Please feel free to add more and fix/remove entries with issues.
