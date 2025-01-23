@@ -1,3 +1,6 @@
+### Australia
+* freq=915875000 | bw=250000 | sf=9 | cr=5 | Sydney, (Sydney RNS)
+
 ### Belgium
 * freq=867200000 | bw=125000 | sf=8 | cr=5 | Duffel, (SiSCD-Node)
 
