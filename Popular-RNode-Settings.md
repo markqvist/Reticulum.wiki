@@ -19,6 +19,6 @@ Settings are `frequency`, `bandwidth`, and `spreading factor` in that order.
 ### United States
 * freq=914875000 | bw=125000 | sf=8 | Portsmouth NH (Kaizen)
 
-Note that radios using different `transmit power` and `coding rate` values can still communicate ([source](https://github.com/markqvist/Reticulum/discussions/646#discussioncomment-12007561)), so those values are not listed. Feel free to use whatever suits your particular situation.
+Note that radios using different `transmit power` and `coding rate` values can still communicate ([source](https://github.com/markqvist/Reticulum/discussions/646#discussioncomment-12007561)), so those values are not listed.
 
-Please feel free to add more and fix/remove entries with issues.
+See [the manual](https://markqvist.github.io/Reticulum/manual/interfaces.html#interfaces-rnode) for details, and please feel free to add more entries and/or fix those with issues.
