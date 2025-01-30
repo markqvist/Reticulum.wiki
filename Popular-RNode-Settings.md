@@ -1,4 +1,4 @@
-These RNode frequency settings are here to provide a starting point when connecting to other people's Reticulum networks over LoRa. They aren't necessarily "recommended" or official in any way, and it's your responsibility to make sure you aren't breaking any local laws.
+These RNode frequency settings are here to provide a starting point when connecting to local Reticulum networks using LoRa. They aren't necessarily "recommended" or official in any way, and it's your responsibility to make sure you aren't breaking any local laws.
 
 ### Australia
 * freq=915875000 | bw=250000 | sf=9 | cr=5 | Sydney, (Sydney RNS)
