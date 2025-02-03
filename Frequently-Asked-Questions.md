@@ -137,6 +137,16 @@ Depends on the hardware. ESP32 based devices idle at around 150 mA for planning 
 
 nRF52 based systems have dramatically lower idle power consumption.
 
+## Can RNode have more than a 10% duty cycle in the EU?
+
+> en300/220 allows increased power and duty cycle in some bands if "advanced interference mitigation" and/or "polite spectrum acces" is implemented, or the device is "under control of a network access point". Actual implementation into local law is not completely harmonised and varies from country to country, so you'll have to do your own local research.
+>
+> But RNode does implement advanced interference mitigation techniques that conform to the performance set forth in the relevant ETSI standards if the interference avoidance option is turned on in the firmware.
+>
+> I'm not a lawyer, of course, so ultimately it's anyones own judgement and responsibility of this, but at least wanted to make a note of this.
+
+\- Mark Qvist ([source](https://matrix.to/#/%23reticulum:matrix.org/$2WYc8MWDZEQkbJYvufXgkhA3dNcHbmy7tVjKjJvt9RI))
+
 ## Why won't my TX Power go over 17 / Radio State Mismatch
 
 Many of the boards RNode supports technically support up to 20 dBm, but are only rated to 17 for continuous operation. The Semtech datasheets are clear they can only be run at 20 dBm at a small duty cycle, but can be frustratingly vague on the specifics. As an announce may take up to 30 seconds at slower data rates (where you'd be more likely to use high power) and the IoT model for LoRa tends to expect very short transmission times, it's nearly certain an RNode at 20 dBm would damage itself nearly immediately. The firmware for the boards that only support 17 dBm continuous will cap the power, and if the software tries to push it further, the RNode will report the radio is at 17, and the software will see that as a Radio State Mismatch error.
