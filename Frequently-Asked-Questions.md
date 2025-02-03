@@ -137,7 +137,7 @@ Depends on the hardware. ESP32 based devices idle at around 150 mA for planning 
 
 nRF52 based systems have dramatically lower idle power consumption.
 
-## Can RNode have more than a 10% duty cycle in the EU?
+## Does RNode support “advanced interference mitigation” or "polite spectrum access"?
 
 > en300/220 allows increased power and duty cycle in some bands if "advanced interference mitigation" and/or "polite spectrum acces" is implemented, or the device is "under control of a network access point". Actual implementation into local law is not completely harmonised and varies from country to country, so you'll have to do your own local research.
 >
