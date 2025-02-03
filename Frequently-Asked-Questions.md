@@ -30,22 +30,6 @@ The details of how announces are propagated and complicated and can break down t
 
 For those familiar with DNS, this is not unlike a local name server that knows the local hosts, but must query another server when an unknown server is requested. The major difference is in this case it doesn't need an upstream server, it can query the network as a whole.
 
-## How is Reticulum different from _Insert System Here_?
-
-It's hard to say without knowing both systems rather well. Reticulum is a routed network stack that functions over multiple media, physical and virtual, including TCP, RF, Serial, and I2P. 
-
-If you're asking about a messenger app, then you're comparing it to Sideband or Nomad Network, which uses LXMF to transmit messages over Reticulum.
-
-If you're asking about a LoRa radio messenger, then it provides multiple physical interfaces beyond LoRa.
-
-If you're asking about a file transfer app, then LXMF can transfer files across Reticulum with E2EE.
-
-If you're asking about voice transmissions, then LXMF uses CODEC2 to transmit voice at approximately 2400 bps while still being intelligible. Due to the limitations of CODEC2, this will not be the quality of typical VoIP, but a custom Reticulum app could provide VoIP-like communications over high-speed links.
-
-If you're a developer, it's a network stack. It transfers data. It is end to end encrypted and uses ephemeral AES encryption over links established using public/private key exchanges. It currently lacks multicast (for encryption reasons) but the "group" destination with distributed routing is currently under development.
-
-Reticulum focuses on efficiency, decentralization, and security. Without examining other projects from the ground up, this is as good a primer as possible.
-
 ## How secure is Reticulum?
 
 Short version: Used properly, Reticulum meets or exceeds industry standards. It has forward secrecy and uses proven cryptographic primitives in proven methods. If any of these standards become insecure, Reticulum is designed for easy replacement of cryptographic standards.
