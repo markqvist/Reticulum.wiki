@@ -3,10 +3,13 @@ These RNode frequency settings are here to provide a starting point when connect
 Settings are `frequency`, `bandwidth`, and `spreadingfactor` in that order.
 
 ### Australia
-* freq=915875000 | bw=250000 | sf=9 | Sydney, (Sydney RNS)
+* freq=915875000 | bw=250000 | sf=9 | Sydney (Sydney RNS)
 
 ### Belgium
-* freq=867200000 | bw=125000 | sf=8 | Duffel, (SiSCD-Node)
+* freq=867200000 | bw=125000 | sf=8 | Duffel (SiSCD-Node)
+
+### Netherlands
+* freq=867200000 | bw=125000 | sf=8 | Rotterdam Nesselande (undique)
 
 ### Sweden
 * freq=869300000 | bw=125000 | sf=8 | Gothenburg, ([source](https://matrix.to/#/#reticulum:matrix.org/$qrYrJEl0gpcTlDaDCCNEKhWp5pMAFRpSLecWxjZESdY))
@@ -17,7 +20,7 @@ Settings are `frequency`, `bandwidth`, and `spreadingfactor` in that order.
 * freq=867500000 | bw=125000 | sf=9 | Various Locations ([source](https://www.youtube.com/watch?v=aBt56UpaQ0E))
 
 ### United States
-* freq=914875000 | bw=125000 | sf=8 | Portsmouth NH (Kaizen)
+* freq=914875000 | bw=125000 | sf=8 | Portsmouth, NH (Kaizen)
 
 Note that radios using different `txpower` and `codingrate` values can still communicate ([source](https://github.com/markqvist/Reticulum/discussions/646#discussioncomment-12007561)), so those values are not listed.
 
