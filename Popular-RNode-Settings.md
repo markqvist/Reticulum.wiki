@@ -10,6 +10,7 @@ Settings are `frequency`, `bandwidth`, and `spreadingfactor` in that order.
 
 ### Germany
 * freq=867200000 | bw=125000 | sf=8 | Schwerin (Mecklenburg-Vorpommern)
+* freq=433125000 | bw=125000 | sf=8 | Schwerin (Mecklenburg-Vorpommern)
 
 ### Netherlands
 * freq=867200000 | bw=125000 | sf=8 | Rotterdam Nesselande (undique)
