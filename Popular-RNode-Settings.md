@@ -8,6 +8,9 @@ Settings are `frequency`, `bandwidth`, and `spreadingfactor` in that order.
 ### Belgium
 * freq=867200000 | bw=125000 | sf=8 | Duffel (SiSCD-Node)
 
+### Germany
+* freq=867200000 | bw=125000 | sf=8 | Schwerin (Mecklenburg-Vorpommern)
+
 ### Netherlands
 * freq=867200000 | bw=125000 | sf=8 | Rotterdam Nesselande (undique)
 
