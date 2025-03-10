@@ -46,5 +46,5 @@ Note that radios using different `txpower` and `codingrate` values can still com
 
 ### United States
 * freq=914875000 | bw=125000 | sf=8 | Portsmouth NH (Kaizen)
-* freq=914875000 | bw=125 | sf=8 | Olympia WA (Solar RNode 344F, [source](https://rmap.world/))
-* freq=914875000 | bw=125 | sf=8 | Chicago IL (chicago_nomad, [source](https://rmap.world/))
+* freq=914875000 | bw=125000 | sf=8 | Olympia WA (Solar RNode 344F, [source](https://rmap.world/))
+* freq=914875000 | bw=125000 | sf=8 | Chicago IL (chicago_nomad, [source](https://rmap.world/))
