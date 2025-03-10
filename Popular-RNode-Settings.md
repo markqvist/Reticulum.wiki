@@ -12,8 +12,17 @@ Settings are `frequency`, `bandwidth`, and `spreadingfactor` in that order.
 * freq=867200000 | bw=125000 | sf=8 | Schwerin (Mecklenburg-Vorpommern)
 * freq=433125000 | bw=125000 | sf=8 | Schwerin (Mecklenburg-Vorpommern)
 
+### Italy
+* freq=869525000 | bw=250000 | sf=8 | Salerno (F LoRa Node, [source](https://rmap.world/))
+* freq=867200000 | bw=125000 | sf=7 | Brescia (N0SIGNAL, [source](https://rmap.world/))
+* freq=867200000 | bw=125000 | sf=7 | Treviso (Arg0net RRP, [source](https://rmap.world/))
+* freq=433600000 | bw=125000 | sf=12 | Genova (XZ Group LoRa, [source](https://rmap.world/))
+
 ### Netherlands
 * freq=867200000 | bw=125000 | sf=8 | Rotterdam Nesselande (undique)
+
+### Spain
+* freq=868200000 | bw=125000 | sf=8 | Madrid (Quixote Radio Shack, [source](https://rmap.world/))
 
 ### Sweden
 * freq=869300000 | bw=125000 | sf=8 | Gothenburg ([source](https://matrix.to/#/#reticulum:matrix.org/$qrYrJEl0gpcTlDaDCCNEKhWp5pMAFRpSLecWxjZESdY))
