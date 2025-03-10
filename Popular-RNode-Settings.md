@@ -8,6 +8,9 @@ Settings are `frequency`, `bandwidth`, and `spreadingfactor` in that order.
 ### Belgium
 * freq=867200000 | bw=125000 | sf=8 | Duffel (SiSCD-Node)
 
+### Finland
+* freq=869420000 | bw=125000 | sf=8 | Turku (TurkuFI, [source](https://rmap.world/))
+
 ### Germany
 * freq=867200000 | bw=125000 | sf=8 | Schwerin (Mecklenburg-Vorpommern)
 * freq=433125000 | bw=125000 | sf=8 | Schwerin (Mecklenburg-Vorpommern)
@@ -19,7 +22,8 @@ Settings are `frequency`, `bandwidth`, and `spreadingfactor` in that order.
 * freq=433600000 | bw=125000 | sf=12 | Genova (XZ Group LoRa, [source](https://rmap.world/))
 
 ### Netherlands
-* freq=867200000 | bw=125000 | sf=8 | Rotterdam Nesselande (undique)
+* freq=867200000 | bw=125000 | sf=8 | Rotterdam Nesselande (Undique)
+* freq=869400000 | bw=125000 | sf=8 | Brugge (RNS Brugge Gateway, [source](https://rmap.world/))
 
 ### Spain
 * freq=868200000 | bw=125000 | sf=8 | Madrid (Quixote Radio Shack, [source](https://rmap.world/))
@@ -29,11 +33,18 @@ Settings are `frequency`, `bandwidth`, and `spreadingfactor` in that order.
 * freq=433575000 | bw=125000 | sf=8 | Boras ([source](https://matrix.to/#/#reticulum:matrix.org/$qrYrJEl0gpcTlDaDCCNEKhWp5pMAFRpSLecWxjZESdY))
 * freq=866000000 | bw=125000 | sf=8 | Mörbylånga/Bredinge ([source](https://github.com/markqvist/Reticulum/wiki/_compare/f47171c394e5a8d1c15c19be3b6f42c6cb719c14))
 
+### Switzerland
+* freq=868000000 | bw=250000 | sf=8 | Bern (Swisslibertarians No, [source](https://rmap.world/))
+
 ### United Kingdom
 * freq=867500000 | bw=125000 | sf=9 | Various Locations ([source](https://www.youtube.com/watch?v=aBt56UpaQ0E))
+* freq=867500000 | bw=125000 | sf=9 | St. Helens (Reginald Rd LoRa, [source](https://rmap.world/))
+* freq=867500000 | bw=125000 | sf=9 | Edinburgh (VonChaos 868MHz, [source](https://rmap.world/))
+* freq=2427000000 | bw=812500 | sf=7 | Edinburgh (VonChaos 2.4GHz, [source](https://rmap.world/))
 
 ### United States
-* freq=914875000 | bw=125000 | sf=8 | Portsmouth, NH (Kaizen)
+* freq=914875000 | bw=125000 | sf=8 | Portsmouth NH (Kaizen)
+* freq=914875000 | bw=125 | sf=8 | Olympia WA (Solar RNode 344F, [source](https://rmap.world/))
 
 Note that radios using different `txpower` and `codingrate` values can still communicate ([source](https://github.com/markqvist/Reticulum/discussions/646#discussioncomment-12007561)), so those values are not listed.
 
