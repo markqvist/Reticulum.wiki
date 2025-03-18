@@ -15,6 +15,7 @@ Note that radios using different `txpower` and `codingrate` values can still com
 
 ### Germany
 * freq=869525000 | bw=250000 | sf=10 | Schwerin (Mecklenburg-Vorpommern)
+* freq=433125000 | bw=125000 | sf=8 | Schwerin (Mecklenburg-Vorpommern)
 
 ### Italy
 * freq=869525000 | bw=250000 | sf=8 | Salerno (F LoRa Node, [source](https://rmap.world/))
