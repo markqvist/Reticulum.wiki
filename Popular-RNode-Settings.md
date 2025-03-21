@@ -6,6 +6,7 @@ Note that radios using different `txpower` and `codingrate` values can still com
 
 ### Australia
 * freq=915875000 | bw=250000 | sf=9 | Sydney (Sydney RNS)
+* freq=925875000 | bw=250000 | sf=8 | Sydney (VK2DIO T-Beam, [source](https://rmap.world/))
 
 ### Belgium
 * freq=867200000 | bw=125000 | sf=8 | Duffel (SiSCD-Node)
