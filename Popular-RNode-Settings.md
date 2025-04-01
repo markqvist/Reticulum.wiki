@@ -17,6 +17,7 @@ Note that radios using different `txpower` and `codingrate` values can still com
 * freq=869420000 | bw=125000 | sf=8 | Turku (TurkuFI, [source](https://rmap.world/))
 
 ### Germany
+* freq=869400000 | bw=250000 | sf=7 | Darmstadt (CCC Darmstadt)
 * freq=867200000 | bw=125000 | sf=8 | Schwerin (Mecklenburg-Vorpommern)
 * freq=869525000 | bw=125000 | sf=8 | Wiesbaden (data.haus Germany)
 
