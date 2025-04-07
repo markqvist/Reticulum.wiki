@@ -22,8 +22,7 @@
 - [nomadForum](https://codeberg.org/AutumnSpark1226/nomadForum) - Forum/BBS software for NomadNet pages.
 - [Ren Browser](https://github.com/Sudo-Ivan/Ren-Browser) - NomadNet Page Browser.
 - [LXMFy](https://lxmfy.quad4.io/) - LXMF Bot Framework.
-- [LXMFy JS8Call Bot](https://github.com/lxmfy/js8call-bot) - JS8Call bot built using LXMFy framework.
-- [LXMFy Ollama Bot](https://github.com/lxmfy/ollama-bot) - Ollama bot built using LXMFy framework.
+- [Awesome LXMFy Bots](https://github.com/lxmfy/awesome-lxmfy-bots)
 
 ## Dedicated LXMF Clients
 - [NomadNet](https://github.com/markqvist/NomadNet) - Terminal-based client
