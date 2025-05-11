@@ -20,9 +20,10 @@
 - [RNS-Tools](https://github.com/SebastianObi/RNS-Tools) - Various tools that use Reticulum as a network stack.
 - [POPR](https://github.com/faragher/POPR) - Reticulum LXM distribution based on Post Office Protocol
 - [nomadForum](https://codeberg.org/AutumnSpark1226/nomadForum) - Forum/BBS software for NomadNet pages.
-- [Ren Browser](https://github.com/Sudo-Ivan/Ren-Browser) - NomadNet Page Browser.
+- [Ren Browser](https://github.com/Sudo-Ivan/Ren-Browser) - NomadNet Page Browser (Archived).
 - [LXMFy](https://lxmfy.quad4.io/) - LXMF Bot Framework.
 - [Awesome LXMFy Bots](https://github.com/lxmfy/awesome-lxmfy-bots) - A list of bots created with LXMFy bot framework.
+- [rns-status-page](https://github.com/Sudo-Ivan/rns-status-page) - A status page for the Reticulum Network.
 
 ## Dedicated LXMF Clients
 - [NomadNet](https://github.com/markqvist/NomadNet) - Terminal-based client
