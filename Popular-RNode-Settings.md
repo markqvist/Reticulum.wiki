@@ -27,6 +27,9 @@ Note that radios using different `txpower` and `codingrate` values can still com
 * freq=867200000 | bw=125000 | sf=7 | Treviso (Arg0net RRP, [source](https://rmap.world/))
 * freq=433600000 | bw=125000 | sf=12 | Genova (XZ Group LoRa, [source](https://rmap.world/))
 
+### Malaysia / Singapore / Thailand (AS923)
+* freq=920500000 | bw=125000 | sf=8 | (LoraWAN Regional Parameters, [source](https://lora-alliance.org/wp-content/uploads/2020/11/lorawan_regional_parameters_v1.0.3reva_0.pdf))
+
 ### Netherlands
 * freq=867200000 | bw=125000 | sf=8 | Rotterdam Nesselande (Undique)
 * freq=869400000 | bw=125000 | sf=8 | Brugge (RNS Brugge Gateway, [source](https://rmap.world/))
