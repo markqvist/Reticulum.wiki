@@ -11,6 +11,10 @@
 - [reticulum-zig](https://github.com/ion232/reticulum-zig) - Zig implementation for embedded devices and operating systems.
 - [rns.js](https://github.com/liamcottle/rns.js/) - An _in-progress_ Javascript implementation of the Reticulum Network Stack
 
+## General Resources & Information
+- [RMap.world](https://rmap.world/) - Community-provided world map with publicly accessible Reticulum nodes and access points.
+- [Reticulum Channel](https://hub.federated.channel/channel/reticulum) - Federated ActivityPub channel providing news and release updates related to Reticulum.
+
 ## Application-Layer Protocols
 - [LXMF](https://github.com/markqvist/LXMF) - Very flexible and extensible messaging protocol with support for voice messages, image messages, file attachments and more.
 - [LXST](https://github.com/markqvist/LXST) - Real-time, general purpose voice and signals transport protocol with built-in telephony primitives.
