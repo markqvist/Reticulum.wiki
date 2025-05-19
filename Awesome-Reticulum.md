@@ -24,6 +24,7 @@
 - [LXMFy](https://lxmfy.quad4.io/) - LXMF Bot Framework.
 - [Awesome LXMFy Bots](https://github.com/lxmfy/awesome-lxmfy-bots) - A list of bots created with LXMFy bot framework.
 - [rns-status-page](https://github.com/Sudo-Ivan/rns-status-page) - A status page for the Reticulum Network.
+- [rnmon](https://github.com/lbatalha/rnmon) - Monitoring daemon for pushing the status of multiple RNS systems to InfluxDB.
 
 ## Dedicated LXMF Clients
 - [NomadNet](https://github.com/markqvist/NomadNet) - Terminal-based client
