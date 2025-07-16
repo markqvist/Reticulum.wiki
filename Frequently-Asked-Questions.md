@@ -125,7 +125,7 @@ nRF52 based systems have dramatically lower idle power consumption.
 
 ## How does RNode deal with duty cycle limits?
 
-There are also multiple airtime limit options available in the RNode interface options. See [the manual](https://reticulum.network/manual/interfaces.html#rnode-lora-interface) for details.
+There are multiple airtime limit options available in the RNode interface options. See [the manual](https://reticulum.network/manual/interfaces.html#rnode-lora-interface) for details.
 
 In the EU, RNode **may** be allowed relaxed limits:
 
