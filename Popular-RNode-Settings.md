@@ -9,7 +9,7 @@ Note that radios using different `txpower` and `codingrate` values can still com
 ### Australia
 * freq=925875000 | bw=250000 | sf=9 | Western Sydney (sydney.reticulum.au)
 * freq=925875000 | bw=250000 | sf=11 | Sydney (VK2DIO T-Beam, [source](https://rmap.world/))
-* freq=925875000 | bw=250000 | sf=11 | Brisbane ([source](https://wiki.bmug.com.au/en/Reticulum/Settings))
+* freq=925875000 | bw=250000 | sf=9 | Brisbane ([source](https://wiki.bmug.com.au/en/Reticulum/Settings))
 
 ### Belgium
 * freq=867200000 | bw=125000 | sf=8 | Duffel (SiSCD-Node)
