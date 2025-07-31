@@ -42,8 +42,9 @@
 - [Reticulum MeshChat](https://github.com/liamcottle/reticulum-meshchat) - Desktop GUI client
 - [Sideband](https://github.com/markqvist/Sideband) - Cross-platform GUI client
 
-## Tools & Resourrrces for Creating NomadNet Pages
+## Tools & Resources for Creating NomadNet Pages
 - [Micron Playground](https://rfnexus.github.io/micron-parser-js/)
+- [org-micron](https://codeberg.org/qbit/org-micron) a basic org-backend to convert org-mode files to Micron.
 
 ## Alternative installation methods and custom firmware
 - Experimental [microReticulum Firmware](https://github.com/attermann/microReticulum_Firmware) for RNode devices with embedded Reticulum Transport Instance
