@@ -23,6 +23,7 @@
 ## Tools and software around LXMF and Reticulum
 - [LXMF-Tools](https://github.com/SebastianObi/LXMF-Tools) - A collection of programs and tools to work with LXMF.
 - [LXMF_messageboard](https://github.com/chengtripp/lxmf_messageboard) - Message board implementation hosted by NomadNet.
+- [lxmf-quick-chat](https://github.com/gralexey/lxmf-quick-chat) - Another message board implementation hosted by NomadNet with direct posting.
 - [NomadLand](https://github.com/faragher/NomadLand) - A standalone message board implementation.
 - [lxmf-bot](https://github.com/randogoth/lxmf-bot) - A chatbot Python class for LXMF.
 - [lxmf-message](https://github.com/jooray/lxmf-message) - A Python script to send LXMF messages from the command line.
