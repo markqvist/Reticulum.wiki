@@ -34,6 +34,9 @@ Note that radios using different `txpower` and `codingrate` values can still com
 * freq=867200000 | bw=125000 | sf=8 | Rotterdam Nesselande (Undique)
 * freq=869400000 | bw=125000 | sf=8 | Brugge (RNS Brugge Gateway, [source](https://rmap.world/))
 
+### Norway
+* freq=869525000 | bw=125000 | sf=8 | ([source](https://rmap.world/))
+
 ### Spain
 * freq=868200000 | bw=125000 | sf=8 | Madrid (Quixote Radio Shack, [source](https://rmap.world/))
 
