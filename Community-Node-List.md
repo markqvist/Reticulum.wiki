@@ -11,7 +11,7 @@ These Reticulum interface settings are here to provide a starting point when con
 
 ***
 
-## Regular Internet (TCP)
+## TCP (Regular Internet)
 
 ### Main Testnet
 ```
