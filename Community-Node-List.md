@@ -2,7 +2,7 @@ These Reticulum interface settings are here to provide a starting point when con
 
 ***These nodes are not officially approved in any way, and it is your responsibility to make sure you trust the nodes you're connecting to.***
 
-- Main testnet nodes can also be found at https://reticulum.network/connect.html (also listed here for your convenience)
+- Main testnet nodes can also be found at https://reticulum.network/connect.html (listed here for your convenience)
 - RNode settings can be found at https://github.com/markqvist/Reticulum/wiki/Popular-RNode-Settings
 
 **Notes to contributors:**
