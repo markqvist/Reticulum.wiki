@@ -1,6 +1,6 @@
 These Reticulum interface settings are here to provide a starting point when connecting to the Reticulum Testnet.
 
-### They are not officially approved in any way, and it is your responsibility to make sure you trust the nodes you're connecting to.**
+### They are not officially approved in any way, and it is your responsibility to make sure you trust the nodes you're connecting to.
 
 - Official testnet nodes can be found at https://reticulum.network/connect.html
 - RNode settings can be found at https://github.com/markqvist/Reticulum/wiki/Popular-RNode-Settings
