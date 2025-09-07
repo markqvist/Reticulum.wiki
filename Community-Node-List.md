@@ -1,11 +1,11 @@
 These Reticulum interface settings are here to provide a starting point when connecting to the Reticulum Testnet.
 
-### They are not officially approved in any way, and it is your responsibility to make sure you trust the nodes you're connecting to.
+***These nodes are not officially approved in any way, and it is your responsibility to make sure you trust the nodes you're connecting to.***
 
-- Official testnet nodes can be found at https://reticulum.network/connect.html
+- Main testnet nodes can also be found at https://reticulum.network/connect.html (also listed here for your convenience)
 - RNode settings can be found at https://github.com/markqvist/Reticulum/wiki/Popular-RNode-Settings
 
-#### Notes to contributors:
+**Notes to contributors:**
 - Please only include settings shared directly by those providing the interface, never those acquired from a 3rd party.
 - Please try to keep added interfaces in alphabetical order.
 
