@@ -42,26 +42,11 @@ These Reticulum interface settings are here to provide a starting point when con
     interface_enabled = true
     target_host = rns.beleth.net
     target_port = 4242
-  [[chloe serv]]
-    type = TCPClientInterface
-    interface_enabled = true
-    target_host = pvvv.vea.st
-    target_port = 2424
-  [[dismails TCP Interface]]
-    type = TCPClientInterface
-    interface_enabled = true
-    target_host = rns.dismail.de
-    target_port = 7822
   [[FireZen]]
     type = TCPClientInterface
     interface_enabled = true
     target_host = firezen.com
     target_port = 4242
-  [[fwfyLABS Atlas]]
-    type = TCPClientInterface
-    interface_enabled = true
-    target_host = 67.213.108.79
-    target_port = 2424
   [[g00n.cloud Hub]]
     type = TCPClientInterface
     interface_enabled = true
@@ -81,11 +66,6 @@ These Reticulum interface settings are here to provide a starting point when con
     type = TCPClientInterface
     interface_enabled = true
     target_host = phantom.mobilefabrik.com
-    target_port = 4242
-  [[nisa-node]]
-    type = TCPClientInterface
-    interface_enabled = true
-    target_host = nisa.cat
     target_port = 4242
   [[noDNS1]]
     type = TCPClientInterface
@@ -127,11 +107,6 @@ These Reticulum interface settings are here to provide a starting point when con
     interface_enabled = true
     target_host = node01.rns.bnz.se
     target_port = 4242
-  [[RNS bnZ-RET01]]
-    type = TCPClientInterface
-    interface_enabled = true
-    target_host = ret01.rns.bnz.se
-    target_port = 4242
   [[RNS COMSEC-RD]]
     type = TCPClientInterface
     interface_enabled = true
@@ -142,21 +117,16 @@ These Reticulum interface settings are here to provide a starting point when con
     interface_enabled = true
     target_host = 135.125.238.229
     target_port = 4242
-  [[RNS TCP Node Germany 001]]
-    type = TCPClientInterface
-    interface_enabled = true
-    target_host = 202.61.243.41
-    target_port = 4965
-  [[RNS TCP Node Germany 002]]
-    type = TCPClientInterface
-    interface_enabled = true
-    target_host = 193.26.158.230
-    target_port = 4965
   [[RNS Testnet StoppedCold]]
     type = TCPClientInterface
     interface_enabled = true
     target_host = rns.stoppedcold.com
     target_port = 4242
+  [[RNS_Transport_US-East]]
+    type = TCPClientInterface
+    interface_enabled = true
+    target_host = 45.77.109.86
+    target_port = 4965
   [[rtclm.de]]
     type = TCPClientInterface
     interface_enabled = true
@@ -169,8 +139,52 @@ These Reticulum interface settings are here to provide a starting point when con
     target_port = 44860
   [[Sydney RNS]]
     type = TCPClientInterface
-    enabled = true
+    interface_enabled = true
     target_host = sydney.reticulum.au
+    target_port = 4242
+  [[Tidudanka.com]]
+    type = TCPClientInterface
+    interface_enabled = true
+    target_host = reticulum.tidudanka.com
+    target_port = 37500
+```
+
+### Temporarily or Permanently Offline
+```
+  [[chloe serv]]
+    type = TCPClientInterface
+    interface_enabled = true
+    target_host = pvvv.vea.st
+    target_port = 2424
+  [[dismails TCP Interface]]
+    type = TCPClientInterface
+    interface_enabled = true
+    target_host = rns.dismail.de
+    target_port = 7822
+  [[fwfyLABS Atlas]]
+    type = TCPClientInterface
+    interface_enabled = true
+    target_host = 67.213.108.79
+    target_port = 2424
+  [[nisa-node]]
+    type = TCPClientInterface
+    interface_enabled = true
+    target_host = nisa.cat
+    target_port = 4242
+  [[RNS bnZ-RET01]]
+    type = TCPClientInterface
+    interface_enabled = true
+    target_host = ret01.rns.bnz.se
+    target_port = 4242
+  [[Rocket Tech Hub]]
+    type = TCPClientInterface
+    interface_enabled = true
+    target_host = reticulum.rocket-tech.net
+    target_port = 443
+  [[rothbard_RNS_transport_ZA]]
+    type = TCPClientInterface
+    interface_enabled = true
+    target_host = rothbard.lab.networks.deavmi.assigned.network
     target_port = 4242
   [[The Outpost]]
     type = TCPClientInterface
