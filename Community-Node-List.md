@@ -210,6 +210,10 @@ These Reticulum interface settings are here to provide a starting point when con
     type = I2PInterface
     enabled = true
     peers = guuahj7pyb6ksmjv2bqrjg4cs2wou6cor3ivsi6crntqbzsxnbna.b32.i2p
+  [[Rhein Ruhr Reticulum I2P]]
+    type = I2PInterface
+    enabled = true
+    peers = uwafw2ibzgbk5wteqvcip65mtzatjckzo5avfur7vg5asg47oxkq.b32.i2p
 ```
 
 ## Yggdrasil
