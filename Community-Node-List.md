@@ -149,7 +149,7 @@ These Reticulum interface settings are here to provide a starting point when con
     target_port = 37500
 ```
 
-### Temporarily or Permanently Offline
+### Possibly Offline and/or Outdated
 ```
   [[chloe serv]]
     type = TCPClientInterface
