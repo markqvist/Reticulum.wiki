@@ -230,4 +230,9 @@ These Reticulum interface settings are here to provide a starting point when con
     enabled = true
     target_host = 200:73eb:2e4:14be:aac7:90b3:784b:71a3
     target_port = 4242
+  [[0rbit-yggdrasil]]
+    type = TCPClientInterface
+    interface_enabled = true
+    target_host = 200:978c:6347:8b49:f73e:ac69:daa:f71a
+    target_port = 4242
 ```
