@@ -87,6 +87,11 @@ These Reticulum interface settings are here to provide a starting point when con
     interface_enabled = true
     target_host = reticulum.on6zq.be
     target_port = 4965
+  [[0rbit-Net]]
+    type = TCPClientInterface
+    interface_enabled = true
+    target_host = 93.95.227.8
+    target_port = 49952
   [[Quad4 TCP Node]]
     type = TCPClientInterface
     interface_enabled = true
@@ -147,11 +152,6 @@ These Reticulum interface settings are here to provide a starting point when con
     interface_enabled = true
     target_host = reticulum.tidudanka.com
     target_port = 37500
-  [[0rbit-Net]]
-    type = TCPClientInterface
-    interface_enabled = true
-    target_host = 93.95.227.8
-    target_port = 49952
 ```
 
 ### Possibly Offline and/or Outdated
