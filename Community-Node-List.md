@@ -211,6 +211,10 @@ These Reticulum interface settings are here to provide a starting point when con
 
 ### Community Provided
 ```
+  [[0rbit-Net-I2P]]
+    type = I2PInterface
+    enabled = true
+    peers = 3amqekrikkrvfoyor75tjnlxmswmxiprqx7wknrwsnb46x7kjwuq.b32.i2p
   [[rothbard_RNS_transport_ZA_i2p]]
     type = I2PInterface
     enabled = true
@@ -232,7 +236,7 @@ These Reticulum interface settings are here to provide a starting point when con
     target_port = 4242
   [[0rbit-yggdrasil]]
     type = TCPClientInterface
-    interface_enabled = true
+    enabled = true
     target_host = 200:978c:6347:8b49:f73e:ac69:daa:f71a
     target_port = 4242
 ```
