@@ -2,7 +2,8 @@
 
 ## Non-reference and WIP Reticulum implementations 
 - [microReticulum](https://github.com/attermann/microReticulum) - A work in progress C++ implementation targeting MCUs.
-- [reticulum-elixir](https://github.com/Sgiath/reticulum) - An Elixir implementation.
+- [reticulum-elixir](https://github.com/Sgiath/reticulum) - An Elixir implementation(the last commit was 2 years ago, and it's far from complete).
+- [reticulum_ex](https://codeberg.org/int32/reticulum_ex) - Another Elixir implementation, more complete than the one above, but also WIP.
 - [reticulum-go](https://github.com/Sudo-Ivan/Reticulum-Go) - Go implementation.
 - [reticulum-packet-rs](https://github.com/Erethon/reticulum-packet-rs) - Library to parse Reticulum packets in Rust.
 - [reticulum-rs (Beechat)](https://github.com/BeechatNetworkSystemsLtd/Reticulum-rs) - Different Rust implementation by Beechat
