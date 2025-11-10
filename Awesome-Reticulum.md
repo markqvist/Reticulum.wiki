@@ -17,6 +17,10 @@
 - [RMap.world](https://rmap.world/) - Community-provided world map with publicly accessible Reticulum nodes and access points.
 - [Reticulum Channel](https://hub.federated.channel/channel/reticulum) - Federated ActivityPub channel providing news and release updates related to Reticulum.
 
+## Interfaces
+- [reticulum BLE](https://github.com/torlando-tech/ble-reticulum) - A Bluetooth Low Energy (BLE) interface using BLE mesh (linux only).
+- [RNS-over-HTTP](https://github.com/Sudo-Ivan/RNS-over-HTTP) - A Reticulum interface that tunnels traffic over standard HTTP/S POST requests.
+
 ## Application-Layer Protocols
 - [LXMF](https://github.com/markqvist/LXMF) - Very flexible and extensible messaging protocol with support for voice messages, image messages, file attachments and more.
 - [LXST](https://github.com/markqvist/LXST) - Real-time, general purpose voice and signals transport protocol with built-in telephony primitives.
