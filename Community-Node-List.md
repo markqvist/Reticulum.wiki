@@ -92,10 +92,15 @@ These Reticulum interface settings are here to provide a starting point when con
     interface_enabled = true
     target_host = 93.95.227.8
     target_port = 49952
-  [[Quad4 TCP Node]]
+  [[Quad4 TCP Node 1]]
     type = TCPClientInterface
     interface_enabled = true
     target_host = rns.quad4.io
+    target_port = 4242
+  [[Quad4 TCP Node 2]]
+    type = TCPClientInterface
+    interface_enabled = true
+    target_host = rns2.quad4.io
     target_port = 4242
   [[Quortal TCP Node]]
     type = TCPClientInterface
@@ -152,6 +157,24 @@ These Reticulum interface settings are here to provide a starting point when con
     interface_enabled = true
     target_host = reticulum.tidudanka.com
     target_port = 37500
+```
+
+### Community Provided High Bandwidth
+
+Nodes that are suitable for testing higher quality LXST voice calls and large file transfers.
+
+```
+  [[Quad4 TCP Node 1]]
+    type = TCPClientInterface
+    interface_enabled = true
+    target_host = rns.quad4.io
+    target_port = 4242
+
+  [[Quad4 TCP Node 2]]
+    type = TCPClientInterface
+    interface_enabled = true
+    target_host = rns2.quad4.io
+    target_port = 4242
 ```
 
 ### Possibly Offline and/or Outdated
