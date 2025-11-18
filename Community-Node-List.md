@@ -159,24 +159,6 @@ These Reticulum interface settings are here to provide a starting point when con
     target_port = 37500
 ```
 
-### Community Provided High Bandwidth
-
-Nodes that are suitable for testing higher quality LXST voice calls and large file transfers.
-
-```
-  [[Quad4 TCP Node 1]]
-    type = TCPClientInterface
-    interface_enabled = true
-    target_host = rns.quad4.io
-    target_port = 4242
-
-  [[Quad4 TCP Node 2]]
-    type = TCPClientInterface
-    interface_enabled = true
-    target_host = rns2.quad4.io
-    target_port = 4242
-```
-
 ### Possibly Offline and/or Outdated
 ```
   [[chloe serv]]
