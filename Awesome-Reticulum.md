@@ -20,37 +20,53 @@
 ## Interfaces
 - [reticulum BLE](https://github.com/torlando-tech/ble-reticulum) - A Bluetooth Low Energy (BLE) interface using BLE mesh (linux only).
 - [RNS-over-HTTP](https://github.com/Sudo-Ivan/RNS-over-HTTP) - A Reticulum interface that tunnels traffic over standard HTTP/S POST requests.
+- [rns-over-icmp](https://github.com/matvik22000/rns-over-icmp) - Using ICMP PING packets as a transport layer for Reticulum
+
+## Interface Guides
+- [Reticulum over DNS (Iodine transport)](https://github.com/markqvist/Reticulum/discussions/1002) - Using Reticulum over DNS using a Iodine tunnel.
 
 ## Application-Layer Protocols
 - [LXMF](https://github.com/markqvist/LXMF) - Very flexible and extensible messaging protocol with support for voice messages, image messages, file attachments and more.
 - [LXST](https://github.com/markqvist/LXST) - Real-time, general purpose voice and signals transport protocol with built-in telephony primitives.
 
 ## Tools and software around LXMF and Reticulum
+- [RNS-Tools](https://github.com/SebastianObi/RNS-Tools) - Various small programs and tools which use the Reticulum Network Stack
 - [LXMF-Tools](https://github.com/SebastianObi/LXMF-Tools) - A collection of programs and tools to work with LXMF.
 - [LXMF_messageboard](https://github.com/chengtripp/lxmf_messageboard) - Message board implementation hosted by NomadNet.
 - [lxmf-quick-chat](https://github.com/gralexey/lxmf-quick-chat) - Another message board implementation hosted by NomadNet with direct posting.
 - [NomadLand](https://github.com/faragher/NomadLand) - A standalone message board implementation.
-- [lxmf-bot](https://github.com/randogoth/lxmf-bot) - A chatbot Python class for LXMF.
 - [lxmf-message](https://github.com/jooray/lxmf-message) - A Python script to send LXMF messages from the command line.
 - [RNS-Tools](https://github.com/SebastianObi/RNS-Tools) - Various tools that use Reticulum as a network stack.
 - [POPR](https://github.com/faragher/POPR) - Reticulum LXM distribution based on Post Office Protocol
 - [nomadForum](https://codeberg.org/AutumnSpark1226/nomadForum) - Forum/BBS software for NomadNet pages.
-- [Ren Browser](https://github.com/Sudo-Ivan/Ren-Browser) - NomadNet Page Browser.
-- [LXMFy](https://lxmfy.quad4.io/) - LXMF Bot Framework.
-- [Awesome LXMFy Bots](https://github.com/lxmfy/awesome-lxmfy-bots) - A list of bots created with LXMFy bot framework.
-- [rns-status-page](https://github.com/Sudo-Ivan/rns-status-page) - A status page for the Reticulum Network.
+- [rns-status-page](https://github.com/Sudo-Ivan/rns-status-page) (Archived) - A status page for the Reticulum Network.
 - [rnmon](https://github.com/lbatalha/rnmon) - Monitoring daemon for pushing the status of multiple RNS systems to InfluxDB.
 - [rnsh](https://github.com/acehoss/rnsh) - A remote shell utility based on the RNS's `rnx` aiming for a similar experience to SSH.
 - [rns-page-node](https://github.com/Sudo-Ivan/rns-page-node) - A simple way to serve pages and files over the Reticulum network.
+
+## Browsers
+- [rBrowser](https://github.com/fr33n0w/rBrowser) - A modern, web-based UI for exploring NomadNet nodes and pages over the Reticulum network.
+- [Ren Browser](https://github.com/Sudo-Ivan/Ren-Browser) - NomadNet Page Browser for Desktop and Mobile (Flet).
+
+## Bots
+- [lxmf-bot](https://github.com/randogoth/lxmf-bot) - A chatbot Python class for LXMF.
+- [LXMFy](https://lxmfy.quad4.io/) - A framework for creating LXMF bots on the Reticulum Network.
+- [Awesome LXMFy Bots](https://github.com/lxmfy/awesome-lxmfy-bots) - A list of bots created with LXMFy bot framework.
+- [meteobot](https://github.com/fr33n0w/meteobot) - Reticulum LXMF Meteo Bot v1.0 By F.
+- [LXMF-WX-Bot](https://github.com/DayleDrinkwater/LXMF-WX-Bot) - A bot to tell you the weather
+- [lxmf-echobot](https://github.com/liamcottle/lxmf-echobot) - A simple LXMF echo bot for Reticulum
+
 
 ## Dedicated LXMF Clients
 - [NomadNet](https://github.com/markqvist/NomadNet) - Terminal-based client
 - [Reticulum MeshChat](https://github.com/liamcottle/reticulum-meshchat) - Desktop GUI client
 - [Sideband](https://github.com/markqvist/Sideband) - Cross-platform GUI client
+- [lxmf-cli](https://github.com/fr33n0w/lxmf-cli) - Terminal-based Reticulum LXMF messaging client
 
 ## Tools & Resources for Creating NomadNet Pages
 - [Micron Playground](https://rfnexus.github.io/micron-parser-js/)
 - [org-micron](https://codeberg.org/qbit/org-micron) a basic org-backend to convert org-mode files to Micron.
+- [NomadNet-Pages](https://github.com/SebastianObi/NomadNet-Pages) - Various small example pages/programs for usage with the NomadNet node server or rns_server_page.
 
 ## Alternative installation methods and custom firmware
 - Experimental [microReticulum Firmware](https://github.com/attermann/microReticulum_Firmware) for RNode devices with embedded Reticulum Transport Instance
