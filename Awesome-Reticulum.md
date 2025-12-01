@@ -61,6 +61,7 @@
 - [NomadNet](https://github.com/markqvist/NomadNet) - Terminal-based client
 - [Reticulum MeshChat](https://github.com/liamcottle/reticulum-meshchat) - Desktop GUI client
 - [Sideband](https://github.com/markqvist/Sideband) - Cross-platform GUI client
+- [Columba](https://github.com/torlando-tech/columba) - Android messaging app using Bluetooth LE over Reticulum
 - [lxmf-cli](https://github.com/fr33n0w/lxmf-cli) - Terminal-based Reticulum LXMF messaging client
 
 ## Tools & Resources for Creating NomadNet Pages
