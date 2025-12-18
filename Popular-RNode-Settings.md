@@ -14,6 +14,13 @@ Note that radios using different `txpower` and `codingrate` values can still com
 ### Belgium
 * freq=867200000 | bw=125000 | sf=8 | Duffel (SiSCD-Node)
 
+### China
+
+* freq=470300000 | bw=125000 | sf=9 | Beijing (BJ-RNS-Node, source)
+* freq=471500000 | bw=125000 | sf=10 | Shanghai (SH-LoRa-Gateway)
+* freq=472700000 | bw=250000 | sf=8 | Guangzhou (GZ-Reticulum-Hub, source)
+* freq=473900000 | bw=125000 | sf=11 | Chengdu (CD-LoRa-Node)
+
 ### Finland
 * freq=869420000 | bw=125000 | sf=8 | Turku (TurkuFI, [source](https://rmap.world/))
 
