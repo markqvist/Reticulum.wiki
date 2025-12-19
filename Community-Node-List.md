@@ -107,10 +107,15 @@ These Reticulum interface settings are here to provide a starting point when con
     interface_enabled = true
     target_host = reticulum.qortal.link
     target_port = 4242
-  [[rns.net.china]]
+  [[RNS.net.china]]
     type = TCPClientInterface
     interface_enabled = true
     target_host = rns.net.cn
+    target_port = 4242
+  [[RNS.net.in & RNS.in.net]]
+    type = TCPClientInterface
+    interface_enabled = true
+    target_host = rns.net.in   # Domains rns.net.in and rns.in.net resolve to the same IP address; either can be used.
     target_port = 4242
   [[R-Net TCP]]
     type = TCPClientInterface
