@@ -46,7 +46,7 @@
 
 ## Browsers
 - [rBrowser](https://github.com/fr33n0w/rBrowser) - A modern, web-based UI for exploring NomadNet nodes and pages over the Reticulum network.
-- [Ren Browser](https://github.com/Sudo-Ivan/Ren-Browser) - NomadNet Page Browser for Desktop and Mobile (Flet).
+- [Ren Browser](https://git.quad4.io/Ren/Browser) - NomadNet Page Browser for Desktop and Mobile (Flet).
 - [nomadproxy](https://nomadproxy.kujeger.net/) - NomadNet Page proxy to browser pages from your regular browser. 
 
 ## Bots
