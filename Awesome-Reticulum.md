@@ -4,7 +4,7 @@
 - [microReticulum](https://github.com/attermann/microReticulum) - A work in progress C++ implementation targeting MCUs.
 - [reticulum-elixir](https://github.com/Sgiath/reticulum) - An Elixir implementation(the last commit was 2 years ago, and it's far from complete).
 - [reticulum_ex](https://codeberg.org/int32/reticulum_ex) - Another Elixir implementation, more complete than the one above, but also WIP.
-- [reticulum-go](https://github.com/Sudo-Ivan/Reticulum-Go) - Go implementation.
+- [reticulum-go](https://git.quad4.io/Networks/Reticulum-Go) - Go implementation.
 - [reticulum-packet-rs](https://github.com/Erethon/reticulum-packet-rs) - Library to parse Reticulum packets in Rust.
 - [reticulum-rs (Beechat)](https://github.com/BeechatNetworkSystemsLtd/Reticulum-rs) - Different Rust implementation by Beechat
 - [reticulum-rs](https://github.com/ellenhp/reticulum-rs) - An abandoned Rust implementation targeting `no_std` usecases.
@@ -19,7 +19,7 @@
 
 ## Interfaces
 - [reticulum BLE](https://github.com/torlando-tech/ble-reticulum) - A Bluetooth Low Energy (BLE) interface using BLE mesh (linux only).
-- [RNS-over-HTTP](https://github.com/Sudo-Ivan/RNS-over-HTTP) - A Reticulum interface that tunnels traffic over standard HTTP/S POST requests.
+- [RNS-over-HTTP](https://git.quad4.io/Reticulum-Interfaces/RNS-over-HTTP) - A Reticulum interface that tunnels traffic over standard HTTP/S POST requests.
 - [rns-over-icmp](https://github.com/matvik22000/rns-over-icmp) - Using ICMP PING packets as a transport layer for Reticulum
 
 ## Interface Guides
@@ -42,7 +42,7 @@
 - [rns-status-page](https://github.com/Sudo-Ivan/rns-status-page) (Archived) - A status page for the Reticulum Network.
 - [rnmon](https://github.com/lbatalha/rnmon) - Monitoring daemon for pushing the status of multiple RNS systems to InfluxDB.
 - [rnsh](https://github.com/acehoss/rnsh) - A remote shell utility based on the RNS's `rnx` aiming for a similar experience to SSH.
-- [rns-page-node](https://github.com/Sudo-Ivan/rns-page-node) - A simple way to serve pages and files over the Reticulum network.
+- [rns-page-node](https://git.quad4.io/RNS-Things/rns-page-node) - A simple way to serve pages and files over the Reticulum network.
 
 ## Browsers
 - [rBrowser](https://github.com/fr33n0w/rBrowser) - A modern, web-based UI for exploring NomadNet nodes and pages over the Reticulum network.
